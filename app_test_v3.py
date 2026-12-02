@@ -969,8 +969,6 @@ KM = {
     "Use / prod. day": "ប្រើ / ថ្ងៃផលិត",
     "Order now (packs)": "បញ្ជាទិញឥឡូវ (កញ្ចប់)",
     "Order by": "បញ្ជាទិញមុន",
-    "Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.":
-        "រាប់ក្រដាសម្តង (📦 រាប់ក្រដាសទាំងអស់ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការផលិតប្រើដោយខ្លួនឯង។",
     "Days left / runs out count all days; use per production day comes from 🏭 Log production.":
         "ថ្ងៃនៅសល់ / អស់នៅ គិតគ្រប់ថ្ងៃ; ការប្រើក្នុងមួយថ្ងៃផលិត មកពី 🏭 កត់ការផលិត។",
     "sheets": "សន្លឹក",
@@ -980,11 +978,10 @@ KM = {
     "Type the packs of at least one paper.": "វាយចំនួនកញ្ចប់យ៉ាងហោចណាស់ក្រដាសមួយ។",
     "✅ Count saved for": "✅ បានរក្សាទុកការរាប់សម្រាប់",
     "paper(s).": "ក្រដាស។",
-    "📦 First paper check: count all papers once (📦 Count all papers below).": "📦 ការពិនិត្យក្រដាសលើកដំបូង: រាប់ក្រដាសទាំងអស់ម្តង (📦 រាប់ក្រដាសទាំងអស់ ខាងក្រោម)។",
     "📦 Time for the": "📦 ដល់ពេលពិនិត្យក្រដាស",
     "weekly paper check (last check": "ប្រចាំសប្តាហ៍ (ពិនិត្យចុងក្រោយ",
     "monthly paper check (last check": "ប្រចាំខែ (ពិនិត្យចុងក្រោយ",
-    "). Count all papers below — the app shows what it expected, so you see the waste.": ")។ រាប់ក្រដាសទាំងអស់ខាងក្រោម — កម្មវិធីបង្ហាញចំនួនដែលវារំពឹង ដូច្នេះអ្នកឃើញការខាត។",
+    "). Type ✏️ Available now below — the app shows what it expected, so you see the waste.": ")។ រាប់ក្រដាសទាំងអស់ខាងក្រោម — កម្មវិធីបង្ហាញចំនួនដែលវារំពឹង ដូច្នេះអ្នកឃើញការខាត។",
     "🔗 Paper is taken off every day from 🏭 Log production. Next check (once a": "🔗 ក្រដាសត្រូវបានដកជារៀងរាល់ថ្ងៃពី 🏭 កត់ការផលិត។ ការពិនិត្យបន្ទាប់ (ម្តងក្នុងមួយ",
     "week):": "សប្តាហ៍):",
     "month):": "ខែ):",
@@ -996,6 +993,23 @@ KM = {
     "once a week": "ម្តងក្នុងមួយសប្តាហ៍",
     "once a month": "ម្តងក្នុងមួយខែ",
     "📄 Paper check is due — open **📄 Paper stock** and count all papers": "📄 ដល់ពេលពិនិត្យក្រដាស — បើក **📄 ស្តុកក្រដាសទ្រាប់នំ** ហើយរាប់ក្រដាសទាំងអស់",
+    "✏️ Stock in / available now (all papers)": "✏️ ស្តុកចូល / ស្តុកមានឥឡូវ (ក្រដាសទាំងអស់)",
+    "➕ Stock in (packs)": "➕ ស្តុកចូល (កញ្ចប់)",
+    "✏️ Available now (packs)": "✏️ មានឥឡូវ (កញ្ចប់)",
+    "paper that came in (from Vietnam): added to the stock": "ក្រដាសដែលចូលមក (ពីវៀតណាម): បូកចូលស្តុក",
+    "what you counted: the stock is set to this (weekly / monthly check)": "ចំនួនដែលអ្នករាប់: ស្តុកត្រូវបានកំណត់ទៅលេខនេះ (ពិនិត្យប្រចាំសប្តាហ៍ / ខែ)",
+    "➕ Stock in adds paper that arrived (the oldest open order is marked received). ✏️ Available now sets the stock to what you counted. Leave a paper empty to change nothing for it.":
+        "➕ ស្តុកចូល បូកក្រដាសដែលមកដល់ (ការបញ្ជាទិញចាស់ជាងគេត្រូវបានសម្គាល់ថាបានទទួល)។ ✏️ មានឥឡូវ កំណត់ស្តុកទៅចំនួនដែលអ្នករាប់។ ទុកទទេ ដើម្បីមិនផ្លាស់ប្តូរក្រដាសនោះ។",
+    "**✏️ One line: an order, a delivery or paper used / damaged**": "**✏️ មួយជួរ: ការបញ្ជាទិញ ការទទួល ឬក្រដាសប្រើ / ខូច**",
+    "📦 First paper check: count all papers once (✏️ Stock in / available now, below).": "📦 ការពិនិត្យក្រដាសលើកដំបូង: រាប់ក្រដាសទាំងអស់ម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម)។",
+    "Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.":
+        "រាប់ក្រដាសម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការផលិតប្រើដោយខ្លួនឯង។",
+    "Fix a wrong stock in, count or order here: change the packs (sheets follow) or the sheets, or tick 🗑️ to delete the line, then press 💾 Save changes.":
+        "កែស្តុកចូល ការរាប់ ឬការបញ្ជាទិញដែលខុសនៅទីនេះ: ប្តូរកញ្ចប់ (សន្លឹកប្តូរតាម) ឬសន្លឹក ឬធីក 🗑️ ដើម្បីលុបជួរ រួចចុច 💾 រក្សាទុកការកែ។",
+    "💾 Save changes": "💾 រក្សាទុកការកែ",
+    "Nothing changed.": "គ្មានអ្វីផ្លាស់ប្តូរ។",
+    "line(s) changed,": "ជួរបានកែ,",
+    "deleted.": "បានលុប។",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -2711,9 +2725,9 @@ def page_paper(cfg, can_edit, me):
     lastchk, due, late = paper_check_due(cfg, moves, t)
     every_w = "week" if pc.get("check_every", "week") == "week" else "month"
     if lastchk is None:
-        st.info("📦 First paper check: count all papers once (📦 Count all papers below).")
+        st.info("📦 First paper check: count all papers once (✏️ Stock in / available now, below).")
     elif late:
-        st.warning(f"📦 Time for the {every_w}ly paper check (last check {lastchk:%d %b}). Count all papers below — "
+        st.warning(f"📦 Time for the {every_w}ly paper check (last check {lastchk:%d %b}). Type ✏️ Available now below — "
                    "the app shows what it expected, so you see the waste.")
     else:
         st.caption(f"🔗 Paper is taken off every day from 🏭 Log production. Next check (once a {every_w}): "
@@ -2785,7 +2799,7 @@ def page_paper(cfg, can_edit, me):
         "Order by": st.column_config.TextColumn("Order by"),
         "Status": st.column_config.TextColumn("Status", width="medium")})
     if any(v["stt"]["last_count"] is None for v in info.values()):
-        st.info("Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.")
+        st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
     st.caption("Days left / runs out count all days; use per production day comes from 🏭 Log production.")
     for name in tab["Paper"]:
         v = info[name]
@@ -2799,7 +2813,7 @@ def page_paper(cfg, can_edit, me):
             c3.metric("🏭 Used / production day", f"{int(v['per_pday']):,}", f"{int(per_cday * 30):,} a month", delta_color="off")
             c4.metric("🚚 On order", f"{int(v['onord']):,}", f"{len(stt['open_orders'])} order(s)", delta_color="off")
             if stt["last_count"] is None:
-                st.info("Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.")
+                st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
             elif v["per_pday"] <= 0:
                 st.info("No production logged in the last 30 days, so the app cannot tell how fast the paper goes.")
             else:
@@ -2826,48 +2840,64 @@ def page_paper(cfg, can_edit, me):
     if can_edit:
         st.markdown("---")
         cn = st.session_state.get("paper_cn", 0)
-        with st.expander("📦 Count all papers", expanded=any(v["stt"]["last_count"] is None for v in info.values())):
-            cdate = st.date_input("Count date", value=t, max_value=t, key=f"pcd_{cn}", format="DD/MM/YYYY")
-            cdf = pd.DataFrame([{"Paper": ty["name"], "App says now (sheets)": int(info[ty["name"]]["stock"])
+        with st.expander("✏️ Stock in / available now (all papers)",
+                         expanded=any(v["stt"]["last_count"] is None for v in info.values()) or late):
+            cdate = st.date_input("Date", value=t, max_value=t, key=f"pcd_{cn}", format="DD/MM/YYYY")
+            cdf = pd.DataFrame([{"Paper": ty["name"],
+                                 "App says now (sheets)": int(info[ty["name"]]["stock"])
                                  if info[ty["name"]]["stt"]["last_count"] is not None else None,
-                                 "Packs": None, "+ loose sheets": None,
+                                 "➕ Stock in (packs)": None,
+                                 "✏️ Available now (packs)": None, "+ loose sheets": None,
                                  "Sheets per pack": int(_num(ty.get("per_pack", 1000)))} for ty in pc["types"]])
             ced = st.data_editor(cdf, hide_index=True, width="stretch", key=f"pcg_{cn}",
                                  disabled=["Paper", "App says now (sheets)", "Sheets per pack"], column_config={
                                      "App says now (sheets)": st.column_config.NumberColumn(
                                          "App says now (sheets)", format="%d",
                                          help="stock of the last check + deliveries − what production used since"),
-                                     "Packs": st.column_config.NumberColumn(min_value=0, step=1, format="%d"),
+                                     "➕ Stock in (packs)": st.column_config.NumberColumn(
+                                         "➕ Stock in (packs)", min_value=0, step=1, format="%d",
+                                         help="paper that came in (from Vietnam): added to the stock"),
+                                     "✏️ Available now (packs)": st.column_config.NumberColumn(
+                                         "✏️ Available now (packs)", min_value=0, step=1, format="%d",
+                                         help="what you counted: the stock is set to this (weekly / monthly check)"),
                                      "+ loose sheets": st.column_config.NumberColumn(min_value=0, step=100, format="%d")})
-            st.caption("Leave a paper empty if you did not count it (its old count stays).")
-            if st.button("💾 Save the count", key=f"pcs_{cn}", type="primary"):
-                stamp = now_kh().strftime("%Y-%m-%d %H:%M:%S")
-                new = []
+            st.caption("➕ Stock in adds paper that arrived (the oldest open order is marked received). ✏️ Available now sets "
+                       "the stock to what you counted. Leave a paper empty to change nothing for it.")
+            if st.button("💾 Save", key=f"pcs_{cn}", type="primary"):
+                isnum = lambda v: v is not None and not (isinstance(v, float) and pd.isna(v))
+                base_t = now_kh()
+                new, txt = [], []
                 for r in ced.to_dict("records"):
-                    if r["Packs"] is None and r["+ loose sheets"] is None:
-                        continue
-                    if (isinstance(r["Packs"], float) and pd.isna(r["Packs"])) and \
-                            (isinstance(r["+ loose sheets"], float) and pd.isna(r["+ loose sheets"])):
-                        continue
-                    pk, lo = int(_num(r["Packs"])), int(_num(r["+ loose sheets"]))
-                    sh = pk * int(_num(r["Sheets per pack"]) or 1) + lo
-                    exp_ = r.get("App says now (sheets)")
-                    note_ = ""
-                    if exp_ is not None and not (isinstance(exp_, float) and pd.isna(exp_)):
-                        note_ = f"app said {int(exp_):,} · difference {sh - int(exp_):+,}"
-                    new.append({"Saved_At": stamp, "Date": cdate.isoformat(), "Paper": r["Paper"], "Kind": "count",
-                                "Packs": pk, "Sheets": sh, "Expected": "",
-                                "Order_Id": "", "By": me, "Note": note_, "Entry_Id": uuid.uuid4().hex[:10]})
+                    per = int(_num(r["Sheets per pack"]) or 1)
+                    name = r["Paper"]
+                    if isnum(r["➕ Stock in (packs)"]) and int(_num(r["➕ Stock in (packs)"])) > 0:
+                        pk = int(_num(r["➕ Stock in (packs)"]))
+                        oo = info[name]["stt"]["open_orders"]
+                        oid = str(oo.sort_values("Date").iloc[0]["Entry_Id"]) if len(oo) else ""
+                        new.append({"Saved_At": base_t.strftime("%Y-%m-%d %H:%M:%S"), "Date": cdate.isoformat(),
+                                    "Paper": name, "Kind": "received", "Packs": pk, "Sheets": pk * per, "Expected": "",
+                                    "Order_Id": oid, "By": me, "Note": "", "Entry_Id": uuid.uuid4().hex[:10]})
+                        txt.append(f"{name} +{pk * per:,}")
+                    if isnum(r["✏️ Available now (packs)"]) or isnum(r["+ loose sheets"]):
+                        pk, lo = int(_num(r["✏️ Available now (packs)"])), int(_num(r["+ loose sheets"]))
+                        sh = pk * per + lo
+                        exp_ = r.get("App says now (sheets)")
+                        if isnum(exp_) and isnum(r["➕ Stock in (packs)"]):
+                            exp_ = int(exp_) + int(_num(r["➕ Stock in (packs)"])) * per
+                        note_ = f"app said {int(exp_):,} · difference {sh - int(exp_):+,}" if isnum(exp_) else ""
+                        new.append({"Saved_At": (base_t + timedelta(seconds=1)).strftime("%Y-%m-%d %H:%M:%S"),
+                                    "Date": cdate.isoformat(), "Paper": name, "Kind": "count", "Packs": pk, "Sheets": sh,
+                                    "Expected": "", "Order_Id": "", "By": me, "Note": note_,
+                                    "Entry_Id": uuid.uuid4().hex[:10]})
+                        txt.append(f"{name} = {sh:,}" + (f" ({note_.split('difference ')[-1]})" if note_ else ""))
                 if not new:
                     st.error("Type the packs of at least one paper.")
                 else:
                     try:
                         modify_csv(PAPER_FILE, PAPER_COLS, lambda df: pd.concat([df, pd.DataFrame(new)], ignore_index=True))
-                        audit("paper count", ", ".join(f"{x['Paper']} {x['Sheets']:,}" for x in new))
+                        audit("paper stock in / count", ", ".join(txt))
                         st.session_state["paper_cn"] = cn + 1
-                        diffs = [f"{x['Paper']} {x['Note'].split('difference ')[-1]}" for x in new if "difference" in x["Note"]]
-                        st.session_state["paper_flash"] = (f"✅ Count saved for {len(new)} paper(s)."
-                                                           + (" Difference to the app: " + " · ".join(diffs) if diffs else ""))
+                        st.session_state["paper_flash"] = "✅ Saved: " + " · ".join(txt)
                     except Exception as e:
                         st.error(f"⚠️ Not saved: {e}")
                         st.stop()
@@ -2875,7 +2905,7 @@ def page_paper(cfg, can_edit, me):
         kinds = list(PAPER_KINDS)
         n = st.session_state.get("paper_n", 0)
         with st.form(f"paper_form_{n}"):
-            st.markdown("**✏️ An order, a delivery or paper used / damaged**")
+            st.markdown("**✏️ One line: an order, a delivery or paper used / damaged**")
             a1, a2, a3 = st.columns(3)
             kind = a1.selectbox("What", kinds, format_func=lambda k: PAPER_KINDS[k], key=f"pk_{n}")
             paper = a2.selectbox("Paper", [ty["name"] for ty in pc["types"]], key=f"pp_{n}")
@@ -2913,11 +2943,71 @@ def page_paper(cfg, can_edit, me):
                     st.stop()
                 _rerun_here()
     if not moves.empty:
-        with st.expander(f"🕘 Paper history ({len(moves)})"):
+        with st.expander(f"🕘 Paper history ({len(moves)})" + (" · ✏️ edit" if can_edit else "")):
             h = moves.copy()
             h["What"] = h["Kind"].map(lambda k: PAPER_KINDS.get(k, k))
-            st.dataframe(h.sort_values(["Date", "Saved_At"], ascending=False)[
-                ["Date", "Paper", "What", "Packs", "Sheets", "Expected", "By", "Note"]], hide_index=True, width="stretch")
+            h = h.sort_values(["Date", "Saved_At"], ascending=False).reset_index(drop=True)
+            h["_date"] = h["Date"].map(_day)
+            h["_p"] = h["Packs"].map(_num).astype(int)
+            h["_s"] = h["Sheets"].map(_num).astype(int)
+            view = pd.DataFrame({"Date": h["_date"], "Paper": h["Paper"], "What": h["What"], "Packs": h["_p"],
+                                 "Sheets": h["_s"], "Note": h["Note"].fillna(""), "By": h["By"], "🗑️ Delete": False})
+            if not can_edit:
+                st.dataframe(view.drop(columns="🗑️ Delete"), hide_index=True, width="stretch")
+            else:
+                hn = st.session_state.get("paper_hn", 0)
+                hed = st.data_editor(view, hide_index=True, width="stretch", key=f"paper_hist_{hn}",
+                                     disabled=["Paper", "What", "By"], column_config={
+                                         "Date": st.column_config.DateColumn("Date", format="DD/MM/YYYY"),
+                                         "Packs": st.column_config.NumberColumn("Packs", min_value=0, step=1, format="%d"),
+                                         "Sheets": st.column_config.NumberColumn("Sheets", min_value=0, step=100, format="%d"),
+                                         "🗑️ Delete": st.column_config.CheckboxColumn("🗑️ Delete")})
+                st.caption("Fix a wrong stock in, count or order here: change the packs (sheets follow) or the sheets, "
+                           "or tick 🗑️ to delete the line, then press 💾 Save changes.")
+                if st.button("💾 Save changes", key=f"paper_hist_save_{hn}"):
+                    per_of = {ty["name"]: int(_num(ty.get("per_pack", 1000)) or 1) for ty in pc["types"]}
+                    edits, dels = {}, set()
+                    for i_, r in hed.iterrows():
+                        o_ = h.loc[i_]
+                        eid = str(o_["Entry_Id"])
+                        if bool(r["🗑️ Delete"]):
+                            dels.add(eid)
+                            continue
+                        pk, sh = int(_num(r["Packs"])), int(_num(r["Sheets"]))
+                        if pk != int(o_["_p"]) and sh == int(o_["_s"]):   # packs changed: sheets follow (loose kept)
+                            per = per_of.get(o_["Paper"], 1000)
+                            sh = pk * per + max(int(o_["_s"]) - int(o_["_p"]) * per, 0)
+                        d_ = r["Date"]
+                        ch = {}
+                        if d_ is not None and d_ != o_["_date"]:
+                            ch["Date"] = pd.Timestamp(d_).date().isoformat()
+                        if pk != int(o_["_p"]):
+                            ch["Packs"] = pk
+                        if sh != int(o_["_s"]):
+                            ch["Sheets"] = sh
+                        if str(r["Note"] or "") != str(o_["Note"] if isinstance(o_["Note"], str) else ""):
+                            ch["Note"] = str(r["Note"] or "")
+                        if ch:
+                            edits[eid] = ch
+                    if not edits and not dels:
+                        st.info("Nothing changed.")
+                    else:
+                        def _ch(df):
+                            df = df[~df["Entry_Id"].astype(str).isin(dels)].copy()
+                            for eid, ch in edits.items():
+                                m_ = df["Entry_Id"].astype(str) == eid
+                                for k_, v_ in ch.items():
+                                    df.loc[m_, k_] = v_
+                            return df
+                        try:
+                            modify_csv(PAPER_FILE, PAPER_COLS, _ch)
+                            audit("paper history edited", f"{len(edits)} changed, {len(dels)} deleted")
+                            st.session_state["paper_hn"] = hn + 1
+                            st.session_state["paper_flash"] = f"✅ Saved: {len(edits)} line(s) changed, {len(dels)} deleted."
+                        except Exception as e:
+                            st.error(f"⚠️ Not saved: {e}")
+                            st.stop()
+                        _rerun_here()
     if st.session_state.get("p_role") == "admin":
         with st.expander("⚙️ Paper settings (Admin)"):
             tdf = pd.DataFrame([{"Paper": x["name"], "Used for buns": x.get("buns", "all"),
