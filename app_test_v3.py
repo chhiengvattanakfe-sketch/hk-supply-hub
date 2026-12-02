@@ -958,6 +958,28 @@ KM = {
     "🏭 Full production / day": "🏭 ការផលិតពេញ / ថ្ងៃ",
     "💾 Save paper settings": "💾 រក្សាទុកការកំណត់ក្រដាស",
     "✅ Paper settings saved.": "✅ បានរក្សាទុកការកំណត់ក្រដាស។",
+    "**✏️ An order, a delivery or paper used / damaged**": "**✏️ ការបញ្ជាទិញ ការទទួល ឬក្រដាសប្រើ / ខូច**",
+    "paper(s) to order from Vietnam now:": "ក្រដាសត្រូវបញ្ជាទិញពីវៀតណាមឥឡូវ:",
+    "✅ All papers have enough stock for now.": "✅ ក្រដាសទាំងអស់មានស្តុកគ្រប់គ្រាន់សម្រាប់ពេលនេះ។",
+    "Buns": "នំ",
+    "In stock (sheets)": "ក្នុងស្តុក (សន្លឹក)",
+    "Days left": "ថ្ងៃនៅសល់",
+    "Runs out": "អស់នៅ",
+    "On order": "កំពុងបញ្ជាទិញ",
+    "Use / prod. day": "ប្រើ / ថ្ងៃផលិត",
+    "Order now (packs)": "បញ្ជាទិញឥឡូវ (កញ្ចប់)",
+    "Order by": "បញ្ជាទិញមុន",
+    "Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.":
+        "រាប់ក្រដាសម្តង (📦 រាប់ក្រដាសទាំងអស់ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការផលិតប្រើដោយខ្លួនឯង។",
+    "Days left / runs out count all days; use per production day comes from 🏭 Log production.":
+        "ថ្ងៃនៅសល់ / អស់នៅ គិតគ្រប់ថ្ងៃ; ការប្រើក្នុងមួយថ្ងៃផលិត មកពី 🏭 កត់ការផលិត។",
+    "sheets": "សន្លឹក",
+    "📦 Count all papers": "📦 រាប់ក្រដាសទាំងអស់",
+    "Leave a paper empty if you did not count it (its old count stays).": "ទុកទទេ បើមិនបានរាប់ក្រដាសនោះ (ការរាប់ចាស់នៅដដែល)។",
+    "💾 Save the count": "💾 រក្សាទុកការរាប់",
+    "Type the packs of at least one paper.": "វាយចំនួនកញ្ចប់យ៉ាងហោចណាស់ក្រដាសមួយ។",
+    "✅ Count saved for": "✅ បានរក្សាទុកការរាប់សម្រាប់",
+    "paper(s).": "ក្រដាស។",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -1241,7 +1263,10 @@ DEFAULT_SETTINGS = {
     "round_to": 10,                 # planned pcs rounded up to this
     "max_prod_per_day": 20000,
     # 📄 paper under the buns (ordered from Vietnam): one line per kind of paper
-    "paper": {"types": [{"name": "ក្រដាសទ្រាប់នំ", "buns": "all", "per_bun": 1, "per_pack": 1000}],
+    "paper": {"types": [{"name": f"ក្រដាស {b} {nm}", "buns": b, "per_bun": 1, "per_pack": 1000} for b, nm in (
+                  ("N1", "ធំ"), ("N2", "តូច"), ("N21", "សាស៊ីវ"), ("N22", "សាច់មាន់"), ("N23", "ពងទាប្រៃ"), ("N3", "ត្រាវ"),
+                  ("N31", "ពងមាន់"), ("N32", "សណ្ដែក"))]
+              + [{"name": "ក្រដាស អត់ស្នូល", "buns": "N4, N41, N42, N43, N34", "per_bun": 1, "per_pack": 1000}],
               "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average"},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
     "access_by_role": {"staff": "edit", "sales": "view", "viewer": "view"},   # automatic, by Supply Hub role
     "access_override": {},          # username -> hidden / view / edit, only for people who differ from their role
@@ -2630,6 +2655,18 @@ def _add_prod_days(start, n, cfg):
     return d
 
 
+
+def _cap_share(cfg, prod, buns, ty, t):
+    """share of all production that uses this paper (last 28 days), for the "full production" basis"""
+    if prod.empty:
+        return 1.0
+    p = prod.copy()
+    p["_d"] = p["Prod_Date"].map(_day)
+    p["_n"] = p["Pcs"].map(_num).astype(float)
+    p = p[p["_d"].notna() & (p["_d"] <= t) & (p["_d"] > t - timedelta(days=28))]
+    tot = float(p["_n"].sum())
+    return float(p[p["Bun"].isin(_paper_buns(ty, buns))]["_n"].sum()) / tot if tot else 1.0
+
 def page_paper(cfg, can_edit, me):
     st.subheader("📄 Paper stock — ក្រដាសទ្រាប់នំ")
     pc = paper_cfg(cfg)
@@ -2647,75 +2684,147 @@ def page_paper(cfg, can_edit, me):
                + ("Based on the **average production** of the last 28 days." if pc.get("basis") != "capacity"
                   else f"Based on **full production** ({int(cap):,} pcs a day)."))
     show_flash("paper_flash")
+    rows, info = [], {}
+    order_rank = {"🔴": 0, "🟠": 1, "🟡": 2, "⚪": 3, "🟢": 4}
     for name, stt in state.items():
         ty = stt["type"]
         per_pack = max(float(_num(ty.get("per_pack", 1000))), 1.0)
         avg, ndays = use.get(name, (0.0, 0))
-        per_pday = (cap * float(_num(ty.get("per_bun", 1)) or 1) if pc.get("basis") == "capacity" and cap else avg)
+        per_pday = (cap * float(_num(ty.get("per_bun", 1)) or 1) * _cap_share(cfg, prod, buns, ty, t)
+                    if pc.get("basis") == "capacity" and cap else avg)
         per_cday = per_pday * pdays_week / 7                       # per calendar day
         stock, onord = max(stt["stock"], 0.0), stt["on_order"]
         days_left = stock / per_cday if per_cday else None
-        need_keep = per_cday * keep
-        order_point = per_cday * (lead + keep)
+        need_keep, order_point = per_cday * keep, per_cday * (lead + keep)
         target = per_cday * (lead + keep + cover)
-        short = target - stock - onord
-        packs = int(math.ceil(max(short, 0) / per_pack))
+        packs = int(math.ceil(max(target - stock - onord, 0) / per_pack))
         if stt["last_count"] is None:
-            status, color = "⚪ No count yet", "#9e9e9e"
+            status = "⚪ No count yet"
+        elif per_cday <= 0:
+            status = "🟢 OK"
         elif stock < need_keep and stock + onord < order_point:
-            status, color = "🔴 Less than 1 month — order now", "#c62828"
+            status = "🔴 Less than 1 month — order now"
         elif stock < need_keep:
-            status, color = "🟡 Less than 1 month until the order arrives", "#f9a825"
+            status = "🟡 Less than 1 month until the order arrives"
         elif stock + onord < order_point:
-            status, color = "🟠 Order now from Vietnam", "#ef6c00"
+            status = "🟠 Order now from Vietnam"
         elif stock + onord < order_point + per_cday * 7:
-            status, color = "🟡 Order soon (within a week)", "#f9a825"
+            status = "🟡 Order soon (within a week)"
         else:
-            status, color = "🟢 OK", "#2e7d32"
+            status = "🟢 OK"
         run_out = (t + timedelta(days=int(days_left))) if days_left is not None else None
-        order_by = (t + timedelta(days=int((stock + onord - order_point) / per_cday))) if per_cday else None
-        st.markdown(
-            f"<div style='border-left:6px solid {color};padding:10px 14px;margin:6px 0;border-radius:8px;"
-            f"background:rgba(0,0,0,.03)'><div style='font-size:1.15em'><b>{html.escape(str(name))}</b> · "
-            f"<span style='color:{color}'><b>{status}</b></span></div></div>", unsafe_allow_html=True)
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("📦 In stock now", f"{int(stock):,}", f"{stock / per_pack:,.1f} packs", delta_color="off")
-        c2.metric("📆 Lasts", f"{days_left:,.0f} days" if days_left is not None else "-",
-                  f"until {run_out:%d %b %Y}" if run_out else "", delta_color="off")
-        c3.metric("🏭 Used / production day", f"{int(per_pday):,}", f"{int(per_cday * 30):,} a month", delta_color="off")
-        c4.metric("🚚 On order", f"{int(onord):,}", f"{len(stt['open_orders'])} order(s)", delta_color="off")
-        if stt["last_count"] is None:
-            st.info("Count the paper once (📦 Count below) — from then on the app takes off what production uses.")
-        elif per_pday <= 0:
-            st.info("No production logged in the last 28 days, so the app cannot tell how fast the paper goes.")
-        else:
-            arrive = t + timedelta(days=lead)
-            at_arrival = stock - per_cday * lead + onord
-            if packs > 0 and stock + onord < order_point + per_cday * 7:
-                st.warning(f"🛒 **Order {packs:,} packs ({packs * per_pack:,.0f} sheets) from Vietnam now.** "
-                           f"It arrives about **{arrive:%d %b}**; you will have about "
-                           f"**{max(at_arrival, 0) / per_cday:,.0f} days** left then, and "
-                           f"**{(max(at_arrival, 0) + packs * per_pack) / per_cday:,.0f} days** after it arrives.")
+        order_by = (t + timedelta(days=max(int((stock + onord - order_point) / per_cday), 0))) if per_cday else None
+        need_order = stt["last_count"] is not None and per_cday > 0 and packs > 0 and stock + onord < order_point + per_cday * 7
+        info[name] = dict(stt=stt, ty=ty, per_pack=per_pack, per_pday=per_pday, per_cday=per_cday, stock=stock,
+                          onord=onord, days_left=days_left, need_keep=need_keep, order_point=order_point,
+                          target=target, packs=packs, status=status, run_out=run_out, order_by=order_by,
+                          need_order=need_order, ndays=ndays)
+        rows.append({"Paper": name, "Buns": ", ".join(_paper_buns(ty, buns)) if str(ty.get("buns", "all")).lower() != "all"
+                     else "all", "Status": status, "In stock (sheets)": int(stock),
+                     "Days left": round(days_left) if days_left is not None and stt["last_count"] is not None else None,
+                     "Runs out": f"{run_out:%d %b}" if run_out and stt["last_count"] is not None else "-",
+                     "On order": int(onord), "Use / prod. day": int(per_pday),
+                     "Order now (packs)": packs if need_order else 0,
+                     "Order by": f"{order_by:%d %b}" if order_by and stt["last_count"] is not None else "-"})
+    tab = pd.DataFrame(rows)
+    tab["_r"] = tab["Status"].map(lambda x: order_rank.get(x[:1], 5))
+    tab = tab.sort_values(["_r", "Days left"], na_position="last").drop(columns="_r")
+    n_red = sum(1 for v in info.values() if v["need_order"])
+    if n_red:
+        st.error(f"🛒 **{n_red} paper(s) to order from Vietnam now:** " + " · ".join(
+            f"{k} **{v['packs']:,} packs**" for k, v in info.items() if v["need_order"]))
+    elif all(v["stt"]["last_count"] is not None for v in info.values()):
+        st.success("✅ All papers have enough stock for now.")
+    st.dataframe(tab, hide_index=True, width="stretch", column_config={
+        "Paper": st.column_config.TextColumn("Paper"), "Buns": st.column_config.TextColumn("Buns"),
+        "In stock (sheets)": st.column_config.NumberColumn("In stock (sheets)", format="%d"),
+        "Days left": st.column_config.NumberColumn("Days left", format="%d"),
+        "Runs out": st.column_config.TextColumn("Runs out"),
+        "On order": st.column_config.NumberColumn("On order", format="%d"),
+        "Use / prod. day": st.column_config.NumberColumn("Use / prod. day", format="%d"),
+        "Order now (packs)": st.column_config.NumberColumn("Order now (packs)", format="%d"),
+        "Order by": st.column_config.TextColumn("Order by"),
+        "Status": st.column_config.TextColumn("Status", width="medium")})
+    if any(v["stt"]["last_count"] is None for v in info.values()):
+        st.info("Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.")
+    st.caption("Days left / runs out count all days; use per production day comes from 🏭 Log production.")
+    for name in tab["Paper"]:
+        v = info[name]
+        stt, per_cday = v["stt"], v["per_cday"]
+        with st.expander(f"{v['status'][:1]} {name} — {int(v['stock']):,} sheets"
+                         + (f" · {v['days_left']:,.0f} days" if v["days_left"] is not None and stt["last_count"] is not None else "")):
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("📦 In stock now", f"{int(v['stock']):,}", f"{v['stock'] / v['per_pack']:,.1f} packs", delta_color="off")
+            c2.metric("📆 Lasts", f"{v['days_left']:,.0f} days" if v["days_left"] is not None else "-",
+                      f"until {v['run_out']:%d %b %Y}" if v["run_out"] else "", delta_color="off")
+            c3.metric("🏭 Used / production day", f"{int(v['per_pday']):,}", f"{int(per_cday * 30):,} a month", delta_color="off")
+            c4.metric("🚚 On order", f"{int(v['onord']):,}", f"{len(stt['open_orders'])} order(s)", delta_color="off")
+            if stt["last_count"] is None:
+                st.info("Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.")
+            elif v["per_pday"] <= 0:
+                st.info("No production logged in the last 28 days, so the app cannot tell how fast the paper goes.")
             else:
-                st.success(f"✅ Enough for now. Order by about **{order_by:%d %b %Y}** "
-                           f"(when stock + on order drops under {int(order_point):,} sheets = {lead} days delivery "
-                           f"+ {keep} days kept).")
-            st.caption(f"Keep at least {int(need_keep):,} sheets ({keep} days). Order point {int(order_point):,}. "
-                       f"After an order: {int(target):,} ({lead + keep + cover} days). "
-                       f"Average of {ndays} production day(s) in the last 28 days"
-                       + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
-                          f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
-        if len(stt["open_orders"]):
-            oo = stt["open_orders"][["Date", "Packs", "Sheets", "Expected", "Note"]].copy()
-            st.markdown("**🚚 Open orders**")
-            st.dataframe(oo, hide_index=True, width="stretch")
+                arrive = t + timedelta(days=lead)
+                at_arrival = v["stock"] - per_cday * lead + v["onord"]
+                if v["need_order"]:
+                    st.warning(f"🛒 **Order {v['packs']:,} packs ({v['packs'] * v['per_pack']:,.0f} sheets) from Vietnam now.** "
+                               f"It arrives about **{arrive:%d %b}**; you will have about "
+                               f"**{max(at_arrival, 0) / per_cday:,.0f} days** left then, and "
+                               f"**{(max(at_arrival, 0) + v['packs'] * v['per_pack']) / per_cday:,.0f} days** after it arrives.")
+                else:
+                    st.success(f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** "
+                               f"(when stock + on order drops under {int(v['order_point']):,} sheets = {lead} days delivery "
+                               f"+ {keep} days kept).")
+                st.caption(f"Keep at least {int(v['need_keep']):,} sheets ({keep} days). Order point {int(v['order_point']):,}. "
+                           f"After an order: {int(v['target']):,} ({lead + keep + cover} days). "
+                           f"Average of {v['ndays']} production day(s) in the last 28 days"
+                           + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
+                              f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
+            if len(stt["open_orders"]):
+                st.markdown("**🚚 Open orders**")
+                st.dataframe(stt["open_orders"][["Date", "Packs", "Sheets", "Expected", "Note"]], hide_index=True, width="stretch")
 
     if can_edit:
         st.markdown("---")
+        cn = st.session_state.get("paper_cn", 0)
+        with st.expander("📦 Count all papers", expanded=any(v["stt"]["last_count"] is None for v in info.values())):
+            cdate = st.date_input("Count date", value=t, max_value=t, key=f"pcd_{cn}", format="DD/MM/YYYY")
+            cdf = pd.DataFrame([{"Paper": ty["name"], "Packs": None, "+ loose sheets": None,
+                                 "Sheets per pack": int(_num(ty.get("per_pack", 1000)))} for ty in pc["types"]])
+            ced = st.data_editor(cdf, hide_index=True, width="stretch", key=f"pcg_{cn}",
+                                 disabled=["Paper", "Sheets per pack"], column_config={
+                                     "Packs": st.column_config.NumberColumn(min_value=0, step=1, format="%d"),
+                                     "+ loose sheets": st.column_config.NumberColumn(min_value=0, step=100, format="%d")})
+            st.caption("Leave a paper empty if you did not count it (its old count stays).")
+            if st.button("💾 Save the count", key=f"pcs_{cn}", type="primary"):
+                stamp = now_kh().strftime("%Y-%m-%d %H:%M:%S")
+                new = []
+                for r in ced.to_dict("records"):
+                    if r["Packs"] is None and r["+ loose sheets"] is None:
+                        continue
+                    if (isinstance(r["Packs"], float) and pd.isna(r["Packs"])) and \
+                            (isinstance(r["+ loose sheets"], float) and pd.isna(r["+ loose sheets"])):
+                        continue
+                    pk, lo = int(_num(r["Packs"])), int(_num(r["+ loose sheets"]))
+                    new.append({"Saved_At": stamp, "Date": cdate.isoformat(), "Paper": r["Paper"], "Kind": "count",
+                                "Packs": pk, "Sheets": pk * int(_num(r["Sheets per pack"]) or 1) + lo, "Expected": "",
+                                "Order_Id": "", "By": me, "Note": "", "Entry_Id": uuid.uuid4().hex[:10]})
+                if not new:
+                    st.error("Type the packs of at least one paper.")
+                else:
+                    try:
+                        modify_csv(PAPER_FILE, PAPER_COLS, lambda df: pd.concat([df, pd.DataFrame(new)], ignore_index=True))
+                        audit("paper count", ", ".join(f"{x['Paper']} {x['Sheets']:,}" for x in new))
+                        st.session_state["paper_cn"] = cn + 1
+                        st.session_state["paper_flash"] = f"✅ Count saved for {len(new)} paper(s)."
+                    except Exception as e:
+                        st.error(f"⚠️ Not saved: {e}")
+                        st.stop()
+                    _rerun_here()
         kinds = list(PAPER_KINDS)
         n = st.session_state.get("paper_n", 0)
         with st.form(f"paper_form_{n}"):
-            st.markdown("**✏️ Add a count, an order or a delivery**")
+            st.markdown("**✏️ An order, a delivery or paper used / damaged**")
             a1, a2, a3 = st.columns(3)
             kind = a1.selectbox("What", kinds, format_func=lambda k: PAPER_KINDS[k], key=f"pk_{n}")
             paper = a2.selectbox("Paper", [ty["name"] for ty in pc["types"]], key=f"pp_{n}")
