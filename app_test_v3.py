@@ -892,7 +892,7 @@ KM = {
     "Paper used = production logged × papers per bun. Vietnam delivery takes": "ក្រដាសប្រើ = ការផលិតដែលបានកត់ × ក្រដាសក្នុងមួយនំ។ ការដឹកពីវៀតណាមចំណាយពេល",
     "; keep at least": "; ទុកយ៉ាងតិច",
     "days** of production in stock; each order covers": "ថ្ងៃ** នៃការផលិតក្នុងស្តុក; ការបញ្ជាទិញម្តងគ្រប់",
-    "Based on the **average production** of the last 28 days.": "គិតតាម **ការផលិតមធ្យម** ២៨ ថ្ងៃចុងក្រោយ។",
+    "Based on the **average production** of the last month (30 days).": "គិតតាម **ការផលិតមធ្យម** ខែចុងក្រោយ (៣០ ថ្ងៃ)។",
     "Based on **full production**": "គិតតាម **ការផលិតពេញ**",
     "⚪ No count yet": "⚪ មិនទាន់រាប់",
     "🔴 Less than 1 month — order now": "🔴 តិចជាង ១ ខែ — បញ្ជាទិញឥឡូវ",
@@ -909,8 +909,8 @@ KM = {
     "order(s)": "ការបញ្ជាទិញ",
     "Count the paper once (📦 Count below) — from then on the app takes off what production uses.":
         "រាប់ក្រដាសម្តង (📦 រាប់ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការផលិតប្រើដោយខ្លួនឯង។",
-    "No production logged in the last 28 days, so the app cannot tell how fast the paper goes.":
-        "គ្មានការផលិតកត់ក្នុង ២៨ ថ្ងៃចុងក្រោយ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើក្រដាស។",
+    "No production logged in the last 30 days, so the app cannot tell how fast the paper goes.":
+        "គ្មានការផលិតកត់ក្នុង ៣០ ថ្ងៃចុងក្រោយ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើក្រដាស។",
     "🛒 **Order": "🛒 **បញ្ជាទិញ",
     "from Vietnam now.**": "ពីវៀតណាមឥឡូវ។**",
     "It arrives about": "វាមកដល់ប្រហែល",
@@ -926,7 +926,7 @@ KM = {
     "Order point": "ចំណុចបញ្ជាទិញ",
     "After an order:": "ក្រោយបញ្ជាទិញ:",
     "Average of": "មធ្យមនៃ",
-    "production day(s) in the last 28 days": "ថ្ងៃផលិតក្នុង ២៨ ថ្ងៃចុងក្រោយ",
+    "production day(s) in the last 30 days": "ថ្ងៃផលិតក្នុង ៣០ ថ្ងៃចុងក្រោយ",
     "used since": "ប្រើចាប់តាំងពី",
     "received": "បានទទួល",
     "**🚚 Open orders**": "**🚚 ការបញ្ជាទិញមិនទាន់មកដល់**",
@@ -954,7 +954,7 @@ KM = {
     "🛡️ Keep at least (days)": "🛡️ ទុកយ៉ាងតិច (ថ្ងៃ)",
     "📦 One order covers (days)": "📦 ការបញ្ជាទិញម្តងគ្រប់ (ថ្ងៃ)",
     "Use per day from": "ការប្រើក្នុងមួយថ្ងៃគិតពី",
-    "📊 Average production": "📊 ការផលិតមធ្យម",
+    "📊 Average production (last month)": "📊 ការផលិតមធ្យម (ខែចុងក្រោយ)",
     "🏭 Full production / day": "🏭 ការផលិតពេញ / ថ្ងៃ",
     "💾 Save paper settings": "💾 រក្សាទុកការកំណត់ក្រដាស",
     "✅ Paper settings saved.": "✅ បានរក្សាទុកការកំណត់ក្រដាស។",
@@ -980,6 +980,22 @@ KM = {
     "Type the packs of at least one paper.": "វាយចំនួនកញ្ចប់យ៉ាងហោចណាស់ក្រដាសមួយ។",
     "✅ Count saved for": "✅ បានរក្សាទុកការរាប់សម្រាប់",
     "paper(s).": "ក្រដាស។",
+    "📦 First paper check: count all papers once (📦 Count all papers below).": "📦 ការពិនិត្យក្រដាសលើកដំបូង: រាប់ក្រដាសទាំងអស់ម្តង (📦 រាប់ក្រដាសទាំងអស់ ខាងក្រោម)។",
+    "📦 Time for the": "📦 ដល់ពេលពិនិត្យក្រដាស",
+    "weekly paper check (last check": "ប្រចាំសប្តាហ៍ (ពិនិត្យចុងក្រោយ",
+    "monthly paper check (last check": "ប្រចាំខែ (ពិនិត្យចុងក្រោយ",
+    "). Count all papers below — the app shows what it expected, so you see the waste.": ")។ រាប់ក្រដាសទាំងអស់ខាងក្រោម — កម្មវិធីបង្ហាញចំនួនដែលវារំពឹង ដូច្នេះអ្នកឃើញការខាត។",
+    "🔗 Paper is taken off every day from 🏭 Log production. Next check (once a": "🔗 ក្រដាសត្រូវបានដកជារៀងរាល់ថ្ងៃពី 🏭 កត់ការផលិត។ ការពិនិត្យបន្ទាប់ (ម្តងក្នុងមួយ",
+    "week):": "សប្តាហ៍):",
+    "month):": "ខែ):",
+    "last check": "ពិនិត្យចុងក្រោយ",
+    "App says now (sheets)": "កម្មវិធីថាឥឡូវ (សន្លឹក)",
+    "stock of the last check + deliveries − what production used since": "ស្តុកនៃការពិនិត្យចុងក្រោយ + ការទទួល − ការផលិតប្រើចាប់តាំងពីនោះ",
+    "Difference to the app:": "ខុសពីកម្មវិធី:",
+    "📦 Check (count) the paper": "📦 ពិនិត្យ (រាប់) ក្រដាស",
+    "once a week": "ម្តងក្នុងមួយសប្តាហ៍",
+    "once a month": "ម្តងក្នុងមួយខែ",
+    "📄 Paper check is due — open **📄 Paper stock** and count all papers": "📄 ដល់ពេលពិនិត្យក្រដាស — បើក **📄 ស្តុកក្រដាសទ្រាប់នំ** ហើយរាប់ក្រដាសទាំងអស់",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -1267,7 +1283,7 @@ DEFAULT_SETTINGS = {
                   ("N1", "ធំ"), ("N2", "តូច"), ("N21", "សាស៊ីវ"), ("N22", "សាច់មាន់"), ("N23", "ពងទាប្រៃ"), ("N3", "ត្រាវ"),
                   ("N31", "ពងមាន់"), ("N32", "សណ្ដែក"))]
               + [{"name": "ក្រដាស អត់ស្នូល", "buns": "N4, N41, N42, N43, N34", "per_bun": 1, "per_pack": 1000}],
-              "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average"},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
+              "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week"},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
     "access_by_role": {"staff": "edit", "sales": "view", "viewer": "view"},   # automatic, by Supply Hub role
     "access_override": {},          # username -> hidden / view / edit, only for people who differ from their role
     "access_default": "view",
@@ -2585,7 +2601,7 @@ def _paper_buns(t, buns):
     return [b.strip().upper() for b in re.split(r"[,\s;]+", v) if b.strip()]
 
 
-def paper_use(cfg, prod, buns, t, days=28):
+def paper_use(cfg, prod, buns, t, days=30):
     """Sheets used per production day (average of the last `days` days that have production logged)."""
     pc = paper_cfg(cfg)
     if prod.empty:
@@ -2656,14 +2672,27 @@ def _add_prod_days(start, n, cfg):
 
 
 
+def paper_check_due(cfg, moves, t):
+    """(last check date or None, next due date, overdue?) — paper is taken off by production every day; a real count
+    (check) is only needed once a week or once a month."""
+    pc = paper_cfg(cfg)
+    every = 7 if pc.get("check_every", "week") == "week" else 30
+    last = None
+    if not moves.empty:
+        c = moves[moves["Kind"] == "count"]["Date"].map(_day).dropna()
+        last = max(c) if len(c) else None
+    due = (last + timedelta(days=every)) if last else t
+    return last, due, t >= due
+
+
 def _cap_share(cfg, prod, buns, ty, t):
-    """share of all production that uses this paper (last 28 days), for the "full production" basis"""
+    """share of all production that uses this paper (last 30 days), for the "full production" basis"""
     if prod.empty:
         return 1.0
     p = prod.copy()
     p["_d"] = p["Prod_Date"].map(_day)
     p["_n"] = p["Pcs"].map(_num).astype(float)
-    p = p[p["_d"].notna() & (p["_d"] <= t) & (p["_d"] > t - timedelta(days=28))]
+    p = p[p["_d"].notna() & (p["_d"] <= t) & (p["_d"] > t - timedelta(days=30))]
     tot = float(p["_n"].sum())
     return float(p[p["Bun"].isin(_paper_buns(ty, buns))]["_n"].sum()) / tot if tot else 1.0
 
@@ -2679,9 +2708,19 @@ def page_paper(cfg, can_edit, me):
     lead, keep, cover = int(pc["lead_days"]), int(pc["keep_days"]), int(pc["order_days"])
     wd = cfg.get("prod_days_default", [0, 1, 2, 3, 4, 5]) or [0, 1, 2, 3, 4, 5]
     pdays_week = max(len(wd), 1)
+    lastchk, due, late = paper_check_due(cfg, moves, t)
+    every_w = "week" if pc.get("check_every", "week") == "week" else "month"
+    if lastchk is None:
+        st.info("📦 First paper check: count all papers once (📦 Count all papers below).")
+    elif late:
+        st.warning(f"📦 Time for the {every_w}ly paper check (last check {lastchk:%d %b}). Count all papers below — "
+                   "the app shows what it expected, so you see the waste.")
+    else:
+        st.caption(f"🔗 Paper is taken off every day from 🏭 Log production. Next check (once a {every_w}): "
+                   f"**{due:%a %d %b}** · last check {lastchk:%d %b}.")
     st.caption(f"Paper used = production logged × papers per bun. Vietnam delivery takes **{lead} days**; keep at least "
                f"**{keep} days** of production in stock; each order covers **{cover} days**. "
-               + ("Based on the **average production** of the last 28 days." if pc.get("basis") != "capacity"
+               + ("Based on the **average production** of the last month (30 days)." if pc.get("basis") != "capacity"
                   else f"Based on **full production** ({int(cap):,} pcs a day)."))
     show_flash("paper_flash")
     rows, info = [], {}
@@ -2762,7 +2801,7 @@ def page_paper(cfg, can_edit, me):
             if stt["last_count"] is None:
                 st.info("Count the paper once (📦 Count all papers below) — from then on the app takes off what production uses.")
             elif v["per_pday"] <= 0:
-                st.info("No production logged in the last 28 days, so the app cannot tell how fast the paper goes.")
+                st.info("No production logged in the last 30 days, so the app cannot tell how fast the paper goes.")
             else:
                 arrive = t + timedelta(days=lead)
                 at_arrival = v["stock"] - per_cday * lead + v["onord"]
@@ -2777,7 +2816,7 @@ def page_paper(cfg, can_edit, me):
                                f"+ {keep} days kept).")
                 st.caption(f"Keep at least {int(v['need_keep']):,} sheets ({keep} days). Order point {int(v['order_point']):,}. "
                            f"After an order: {int(v['target']):,} ({lead + keep + cover} days). "
-                           f"Average of {v['ndays']} production day(s) in the last 28 days"
+                           f"Average of {v['ndays']} production day(s) in the last 30 days"
                            + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
                               f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
             if len(stt["open_orders"]):
@@ -2789,10 +2828,15 @@ def page_paper(cfg, can_edit, me):
         cn = st.session_state.get("paper_cn", 0)
         with st.expander("📦 Count all papers", expanded=any(v["stt"]["last_count"] is None for v in info.values())):
             cdate = st.date_input("Count date", value=t, max_value=t, key=f"pcd_{cn}", format="DD/MM/YYYY")
-            cdf = pd.DataFrame([{"Paper": ty["name"], "Packs": None, "+ loose sheets": None,
+            cdf = pd.DataFrame([{"Paper": ty["name"], "App says now (sheets)": int(info[ty["name"]]["stock"])
+                                 if info[ty["name"]]["stt"]["last_count"] is not None else None,
+                                 "Packs": None, "+ loose sheets": None,
                                  "Sheets per pack": int(_num(ty.get("per_pack", 1000)))} for ty in pc["types"]])
             ced = st.data_editor(cdf, hide_index=True, width="stretch", key=f"pcg_{cn}",
-                                 disabled=["Paper", "Sheets per pack"], column_config={
+                                 disabled=["Paper", "App says now (sheets)", "Sheets per pack"], column_config={
+                                     "App says now (sheets)": st.column_config.NumberColumn(
+                                         "App says now (sheets)", format="%d",
+                                         help="stock of the last check + deliveries − what production used since"),
                                      "Packs": st.column_config.NumberColumn(min_value=0, step=1, format="%d"),
                                      "+ loose sheets": st.column_config.NumberColumn(min_value=0, step=100, format="%d")})
             st.caption("Leave a paper empty if you did not count it (its old count stays).")
@@ -2806,9 +2850,14 @@ def page_paper(cfg, can_edit, me):
                             (isinstance(r["+ loose sheets"], float) and pd.isna(r["+ loose sheets"])):
                         continue
                     pk, lo = int(_num(r["Packs"])), int(_num(r["+ loose sheets"]))
+                    sh = pk * int(_num(r["Sheets per pack"]) or 1) + lo
+                    exp_ = r.get("App says now (sheets)")
+                    note_ = ""
+                    if exp_ is not None and not (isinstance(exp_, float) and pd.isna(exp_)):
+                        note_ = f"app said {int(exp_):,} · difference {sh - int(exp_):+,}"
                     new.append({"Saved_At": stamp, "Date": cdate.isoformat(), "Paper": r["Paper"], "Kind": "count",
-                                "Packs": pk, "Sheets": pk * int(_num(r["Sheets per pack"]) or 1) + lo, "Expected": "",
-                                "Order_Id": "", "By": me, "Note": "", "Entry_Id": uuid.uuid4().hex[:10]})
+                                "Packs": pk, "Sheets": sh, "Expected": "",
+                                "Order_Id": "", "By": me, "Note": note_, "Entry_Id": uuid.uuid4().hex[:10]})
                 if not new:
                     st.error("Type the packs of at least one paper.")
                 else:
@@ -2816,7 +2865,9 @@ def page_paper(cfg, can_edit, me):
                         modify_csv(PAPER_FILE, PAPER_COLS, lambda df: pd.concat([df, pd.DataFrame(new)], ignore_index=True))
                         audit("paper count", ", ".join(f"{x['Paper']} {x['Sheets']:,}" for x in new))
                         st.session_state["paper_cn"] = cn + 1
-                        st.session_state["paper_flash"] = f"✅ Count saved for {len(new)} paper(s)."
+                        diffs = [f"{x['Paper']} {x['Note'].split('difference ')[-1]}" for x in new if "difference" in x["Note"]]
+                        st.session_state["paper_flash"] = (f"✅ Count saved for {len(new)} paper(s)."
+                                                           + (" Difference to the app: " + " · ".join(diffs) if diffs else ""))
                     except Exception as e:
                         st.error(f"⚠️ Not saved: {e}")
                         st.stop()
@@ -2883,7 +2934,10 @@ def page_paper(cfg, can_edit, me):
             od = s3.number_input("📦 One order covers (days)", 1, 365, cover, key="paper_cover")
             bs = s4.radio("Use per day from", ["average", "capacity"], horizontal=True,
                           index=0 if pc.get("basis") != "capacity" else 1, key="paper_basis",
-                          format_func=lambda x: "📊 Average production" if x == "average" else "🏭 Full production / day")
+                          format_func=lambda x: "📊 Average production (last month)" if x == "average" else "🏭 Full production / day")
+            ce = st.radio("📦 Check (count) the paper", ["week", "month"], horizontal=True,
+                          index=0 if pc.get("check_every", "week") == "week" else 1, key="paper_every",
+                          format_func=lambda x: "once a week" if x == "week" else "once a month")
             if st.button("💾 Save paper settings", key="paper_set_save"):
                 types = [{"name": str(r["Paper"]).strip(), "buns": str(r["Used for buns"] or "all").strip(),
                           "per_bun": float(_num(r["Papers per bun"]) or 1),
@@ -2892,7 +2946,7 @@ def page_paper(cfg, can_edit, me):
                 try:
                     update_settings(lambda c: c.__setitem__("paper", {"types": types, "lead_days": int(ld),
                                                                       "keep_days": int(kd), "order_days": int(od),
-                                                                      "basis": bs}))
+                                                                      "basis": bs, "check_every": ce}))
                     audit("paper settings saved", f"{len(types)} paper(s), delivery {ld} d, keep {kd} d")
                     st.session_state["paper_flash"] = "✅ Paper settings saved."
                 except Exception as e:
@@ -2997,6 +3051,14 @@ def page_live(cfg, can_edit):
         st.caption("✏️ Sold / day typed by you: " + ", ".join(f"{b} {int(v):,}" for b, v in OWN_SPEED.items() if b in buns))
     own_sales_editor(cfg, can_edit, names, buns, sales, t, {b: sum(batches[b].values()) for b in buns}, "live")
     stock_for_journal(cfg, can_edit, pub, base)
+    try:
+        pm, _r = read_csv(PAPER_FILE, PAPER_COLS)
+        _l, _due, _late = paper_check_due(cfg, pm, t)
+        if _late:
+            st.info("📄 Paper check is due — open **📄 Paper stock** and count all papers"
+                    + (f" (last check {_l:%d %b})." if _l else "."))
+    except Exception:
+        pass
     with st.expander("🗓️ Stock by production date (oldest at the top = sell first)", expanded=True):
         dates = sorted({k for v in batches.values() for k in v})
         if dates:
