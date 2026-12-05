@@ -1037,6 +1037,77 @@ KM = {
     "✅ Saved — the paper forecast uses it now.": "✅ បានរក្សាទុក — ការព្យាករណ៍ក្រដាសប្រើវាឥឡូវនេះ។",
     "↺ Use the app's habit for all": "↺ ប្រើទម្លាប់របស់កម្មវិធីសម្រាប់ទាំងអស់",
     "paper use adjusted": "បានកែការប្រើក្រដាស",
+    # --- 📦 case stock (made from the paper texts) ---
+    "🧾 the sale journal": "🏭 កត់ត្រាការលក់",
+    "— count and save one, the others keep their last count. The cases start with what the app expects: only change what is different.": "— រាប់ ហើយរក្សាទុកមួយ ស្តុកផ្សេងទៀតរក្សាការរាប់ចុងក្រោយ។ តារាងចាប់ផ្តើមពីអ្វីដែលកម្មវិធីរំពឹង: កែតែអ្វីដែលខុសប៉ុណ្ណោះ។",
+    "Start the cases from": "ចាប់ផ្តើមតារាងពី",
+    "⬜ Empty cases": "⬜ តារាងទទេ",
+    "📥 Count cases for printing (Excel, your layout)": "📥 តារាងរាប់សម្រាប់បោះពុម្ព (Excel តាមទម្រង់របស់អ្នក)",
+    "— the others keep their last count. The cases start with what the app expects: only change what is different. Evening: first": "— ស្តុកផ្សេងរក្សាការរាប់ចុងក្រោយ។ តារាងចាប់ផ្តើមពីអ្វីដែលកម្មវិធីរំពឹង: កែតែអ្វីដែលខុស។ ពេលល្ងាច: ដំបូង",
+    "📄 Case stock": "📄 ស្តុកកេស",
+    "📄 Case stock — ក្រដាសទ្រាប់នំ": "📄 ស្តុកកេស",
+    "Case used = the cases in the sale journal (កេស column). Delivery takes": "កេសប្រើ = ការលក់ដែលបានកត់ × កេសក្នុងមួយនំ។ ការដឹកចំណាយពេល",
+    "days** of sales in stock; each order covers": "ថ្ងៃ** នៃការលក់ក្នុងស្តុក; ការបញ្ជាទិញម្តងគ្រប់",
+    "🟠 Order now from the supplier": "🟠 បញ្ជាទិញឥឡូវ",
+    "bundles": "ចង",
+    "Count the case once (📦 Count below) — from then on the app takes off what is sent out.": "រាប់កេសម្តង (📦 រាប់ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការលក់ប្រើដោយខ្លួនឯង។",
+    "No sales in the journal in the last 30 days, so the app cannot tell how fast the case goes.": "គ្មានការលក់កត់ក្នុង ៣០ ថ្ងៃចុងក្រោយ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើកេស។",
+    "from the supplier now.**": "ឥឡូវ។**",
+    "cases =": "កេស =",
+    "sales day(s) in the last 30 days": "ថ្ងៃលក់ក្នុង ៣០ ថ្ងៃចុងក្រោយ",
+    "Case": "កេស",
+    "Bundles": "ចង",
+    "+ loose cases": "+ កេសរាយ",
+    "Type how many bundles or cases.": "វាយចំនួនចង ឬកេស។",
+    "cases of": "កេស",
+    "🕘 Case history": "🕘 ប្រវត្តិកេស",
+    "⚙️ Case settings (Admin)": "⚙️ ការកំណត់កេស (Admin)",
+    "Cases per bun": "កេសក្នុងមួយនំ",
+    "Cases per bundle": "កេសក្នុងមួយចង",
+    "🚚 Delivery (days)": "🚢 ដឹក (ថ្ងៃ)",
+    "📊 Average sales (last month)": "📊 ការលក់មធ្យម (ខែចុងក្រោយ)",
+    "💾 Save case settings": "💾 រក្សាទុកការកំណត់កេស",
+    "✅ Case settings saved.": "✅ បានរក្សាទុកការកំណត់កេស។",
+    "**✏️ An order, a delivery or case used / damaged**": "**✏️ ការបញ្ជាទិញ ការទទួល ឬកេសប្រើ / ខូច**",
+    "case(s) to order now:": "កេសត្រូវបញ្ជាទិញឥឡូវ:",
+    "✅ All cases have enough stock for now.": "✅ កេសទាំងអស់មានស្តុកគ្រប់គ្រាន់សម្រាប់ពេលនេះ។",
+    "In stock (cases)": "ក្នុងស្តុក (កេស)",
+    "Order now (bundles)": "បញ្ជាទិញឥឡូវ (ចង)",
+    "Days left / runs out count all days; use per production day comes from 🧾 the sale journal.": "ថ្ងៃនៅសល់ / អស់នៅ គិតគ្រប់ថ្ងៃ; ការប្រើក្នុងមួយថ្ងៃលក់ មកពី 🧾 បញ្ជីលក់។",
+    "cases": "កេស",
+    "📦 Count all cases": "📦 រាប់កេសទាំងអស់",
+    "Leave a case empty if you did not count it (its old count stays).": "ទុកទទេ បើមិនបានរាប់កេសនោះ (ការរាប់ចាស់នៅដដែល)។",
+    "Type the bundles of at least one case.": "វាយចំនួនចងយ៉ាងហោចណាស់កេសមួយ។",
+    "case(s).": "កេស។",
+    "weekly case check (last check": "ប្រចាំសប្តាហ៍ (ពិនិត្យចុងក្រោយ",
+    "monthly case check (last check": "ប្រចាំខែ (ពិនិត្យចុងក្រោយ",
+    "🔗 Cases are taken off every day from 🧾 the sale journal. Next check (once a": "🔗 កេសត្រូវបានដកជារៀងរាល់ថ្ងៃពី 🧾 បញ្ជីលក់។ ការពិនិត្យបន្ទាប់ (ម្តងក្នុងមួយ",
+    "App says now (cases)": "កម្មវិធីថាឥឡូវ (កេស)",
+    "stock of the last check + deliveries − what was sent out since": "ស្តុកនៃការពិនិត្យចុងក្រោយ + ការទទួល − ការលក់ប្រើចាប់តាំងពីនោះ",
+    "📦 Check (count) the case": "📦 ពិនិត្យ (រាប់) កេស",
+    "📄 Case check is due — open **📄 Case stock** and count all cases": "📄 ដល់ពេលពិនិត្យកេស — បើក **📄 ស្តុកកេស** ហើយរាប់កេសទាំងអស់",
+    "✏️ Stock in / available now (all cases)": "✏️ ស្តុកចូល / ស្តុកមានឥឡូវ (កេសទាំងអស់)",
+    "➕ Stock in (bundles)": "➕ ស្តុកចូល (ចង)",
+    "✏️ Available now (bundles)": "✏️ មានឥឡូវ (ចង)",
+    "case that came in: added to the stock": "កេសដែលចូលមក (): បូកចូលស្តុក",
+    "➕ Stock in adds case that arrived (the oldest open order is marked received). ✏️ Available now sets the stock to what you counted. Leave a case empty to change nothing for it.": "➕ ស្តុកចូល បូកកេសដែលមកដល់ (ការបញ្ជាទិញចាស់ជាងគេត្រូវបានសម្គាល់ថាបានទទួល)។ ✏️ មានឥឡូវ កំណត់ស្តុកទៅចំនួនដែលអ្នករាប់។ ទុកទទេ ដើម្បីមិនផ្លាស់ប្តូរកេសនោះ។",
+    "**✏️ One line: an order, a delivery or case used / damaged**": "**✏️ មួយជួរ: ការបញ្ជាទិញ ការទទួល ឬកេសប្រើ / ខូច**",
+    "📦 First case check: count all cases once (✏️ Stock in / available now, below).": "📦 ការពិនិត្យកេសលើកដំបូង: រាប់កេសទាំងអស់ម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម)។",
+    "Count the case once (✏️ Stock in / available now, below) — from then on the app takes off what is sent out.": "រាប់កេសម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការលក់ប្រើដោយខ្លួនឯង។",
+    "Fix a wrong stock in, count or order here: change the bundles (cases follow) or the cases, or tick 🗑️ to delete the line, then press 💾 Save changes.": "កែស្តុកចូល ការរាប់ ឬការបញ្ជាទិញដែលខុសនៅទីនេះ: ប្តូរចង (កេសប្តូរតាម) ឬកេស ឬធីក 🗑️ ដើម្បីលុបជួរ រួចចុច 💾 រក្សាទុកការកែ។",
+    "Use follows the sales habit of the last 30 days from 🧾 the sale journal, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it.": "ការប្រើតាមទម្លាប់លក់ ៣០ ថ្ងៃចុងក្រោយពី 🧾 បញ្ជីលក់ តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។",
+    "Based on the **sales habit** of the last": "គិតតាម **ទម្លាប់លក់** ចុងក្រោយ",
+    "sales day(s) in the last": "ថ្ងៃលក់ក្នុងរយៈពេល",
+    "No sales in the journal in this time, so the app cannot tell how fast the case goes — type ✏️ your use / week in ✏️ Adjust case use.": "គ្មានការលក់កត់ក្នុងរយៈពេលនេះ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើកេស — វាយ ✏️ ការប្រើ / សប្តាហ៍ ក្នុង ✏️ កែការប្រើកេស។",
+    "Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it. ✏️ = your own use / week.": "ការប្រើតាមទម្លាប់លក់ពី 🧾 បញ្ជីលក់ តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។ ✏️ = ការប្រើ / សប្តាហ៍ របស់អ្នក។",
+    "✏️ Adjust case use (flexible)": "✏️ កែការប្រើកេស (បត់បែន)",
+    "Short (7–14 days) follows a new habit fast; long (60–90 days) is steadier. Type ✏️ your use / week for a case when you know sales will change (more orders, a new customer…); empty = the app's habit. Your number keeps the weekday shape.": "រយៈពេលខ្លី (៧–១៤ ថ្ងៃ) តាមទម្លាប់ថ្មីលឿន; រយៈពេលវែង (៦០–៩០ ថ្ងៃ) ស្ថិរជាង។ វាយ ✏️ ការប្រើ / សប្តាហ៍ សម្រាប់កេស ពេលអ្នកដឹងថាការលក់នឹងប្តូរ (ការបញ្ជាទិញច្រើនជាងមុន អតិថិជនថ្មី…); ទទេ = ទម្លាប់របស់កម្មវិធី។ លេខរបស់អ្នករក្សារូបរាងថ្ងៃក្នុងសប្តាហ៍។",
+    "✅ Saved — the case forecast uses it now.": "✅ បានរក្សាទុក — ការព្យាករណ៍កេសប្រើវាឥឡូវនេះ។",
+    "case use adjusted": "បានកែការប្រើកេស",
+    "📦 Case stock": "📦 ស្តុកកេស",
+    "📦 Case stock — ស្តុកកេស": "📦 ស្តុកកេស",
+    "the cases in the sale journal (កេស column)": "កេសក្នុងបញ្ជីលក់ (ជួរ កេស)",
+    "Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, quiet days); days left and runs out go day by day with it. ✏️ = your own use / week.": "ការប្រើតាមទម្លាប់លក់ពី 🧾 បញ្ជីលក់ តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ ថ្ងៃលក់តិច); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។ ✏️ = ការប្រើ / សប្តាហ៍ របស់អ្នក។",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -1296,6 +1367,8 @@ COUNT_COLS = ["Saved_At", "Count_Date", "Bun", "Prod_Date", "Pcs", "By", "Count_
 ADJ_COLS = ["Saved_At", "Date", "Bun", "Prod_Date", "Pcs", "Reason", "By", "Adj_Id", "Place"]
 PAPER_FILE = "paper_stock.csv"                    # 📄 paper under the buns: counts, orders, deliveries
 PAPER_COLS = ["Saved_At", "Date", "Paper", "Kind", "Packs", "Sheets", "Expected", "Order_Id", "By", "Note", "Entry_Id"]
+CASE_FILE = "case_stock.csv"                      # 📦 cardboard cases: counts, orders, deliveries (same columns)
+CASE_COLS = ["Saved_At", "Date", "Case", "Kind", "Bundles", "Cases", "Expected", "Order_Id", "By", "Note", "Entry_Id"]
 MOVE_FILE = "stock_moves.csv"                     # evening moves: frozen room -> cooling room
 MOVE_COLS = ["Saved_At", "Date", "Bun", "Prod_Date", "Pcs", "From", "To", "By", "Move_Id"]
 # ---- the 3 stocks, each counted and saved by itself ----
@@ -1325,7 +1398,11 @@ DEFAULT_SETTINGS = {
                   ("N31", "ពងមាន់"), ("N32", "សណ្ដែក"))]
               + [{"name": "ក្រដាស អត់ស្នូល", "buns": "N4, N41, N42, N43, N34", "per_bun": 1, "per_pack": 1000}],
               "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week",
-              "habit_days": 30, "own_week": {}},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
+              "habit_days": 30, "own_week": {}},
+    # 📦 cardboard cases (កេស), used once: the cases of each order in the sale journal are taken off
+    "case": {"types": [{"name": "កេស", "buns": "all", "per_bun": 1, "per_pack": 50}],
+             "lead_days": 30, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week",
+             "habit_days": 30, "own_week": {}},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
     "access_by_role": {"staff": "edit", "sales": "view", "viewer": "view"},   # automatic, by Supply Hub role
     "access_override": {},          # username -> hidden / view / edit, only for people who differ from their role
     "access_default": "view",
@@ -2628,11 +2705,11 @@ def stock_for_journal(cfg, can_edit, pub, base):
 PAPER_KINDS = {"count": "📦 Count", "ordered": "🚚 Ordered", "received": "✅ Received", "used": "➖ Used / damaged"}
 
 
-def paper_cfg(cfg):
-    pc = json.loads(json.dumps(DEFAULT_SETTINGS["paper"]))
-    pc.update(cfg.get("paper") or {})
+def paper_cfg(cfg, key="paper"):
+    pc = json.loads(json.dumps(DEFAULT_SETTINGS[key]))
+    pc.update(cfg.get(key) or {})
     types = [t for t in (pc.get("types") or []) if str(t.get("name", "")).strip()]
-    pc["types"] = types or json.loads(json.dumps(DEFAULT_SETTINGS["paper"]["types"]))
+    pc["types"] = types or json.loads(json.dumps(DEFAULT_SETTINGS[key]["types"]))
     return pc
 
 
@@ -2643,12 +2720,12 @@ def _paper_buns(t, buns):
     return [b.strip().upper() for b in re.split(r"[,\s;]+", v) if b.strip()]
 
 
-def paper_use(cfg, prod, buns, t, days=30):
+def paper_use(cfg, prod, buns, t, days=30, key="paper"):
     """The production habit of the last month, per paper and weekday: {paper: ({0..6: sheets}, n_days)}.
     Each weekday = average of the days with production logged on that weekday (a bun not made that day counts 0),
     so N22 made Tue/Fri only, smaller Sundays etc. are followed as they really are. Days with nothing logged
     (closed, or not logged) are left out."""
-    pc = paper_cfg(cfg)
+    pc = paper_cfg(cfg, key)
     if prod.empty:
         return {}
     p = prod.copy()
@@ -2683,9 +2760,9 @@ def _run_out(habit, start, stock, limit=1000):
             return i, d
     return limit, start + timedelta(days=limit)
 
-def paper_state(cfg, prod, buns, moves, t):
+def paper_state(cfg, prod, buns, moves, t, key="paper"):
     """{paper: dict(stock, last_count, on_order, open_orders, used_since, ...)}"""
-    pc = paper_cfg(cfg)
+    pc = paper_cfg(cfg, key)
     mv = moves.copy()
     if not mv.empty:
         mv["_d"] = mv["Date"].map(_day)
@@ -2737,10 +2814,10 @@ def _add_prod_days(start, n, cfg):
 
 
 
-def paper_check_due(cfg, moves, t):
+def paper_check_due(cfg, moves, t, key="paper"):
     """(last check date or None, next due date, overdue?) — paper is taken off by production every day; a real count
     (check) is only needed once a week or once a month."""
-    pc = paper_cfg(cfg)
+    pc = paper_cfg(cfg, key)
     every = 7 if pc.get("check_every", "week") == "week" else 30
     last = None
     if not moves.empty:
@@ -2760,6 +2837,52 @@ def _cap_share(cfg, prod, buns, ty, t):
     p = p[p["_d"].notna() & (p["_d"] <= t) & (p["_d"] > t - timedelta(days=30))]
     tot = float(p["_n"].sum())
     return float(p[p["Bun"].isin(_paper_buns(ty, buns))]["_n"].sum()) / tot if tot else 1.0
+
+
+def journal_cases(cfg):
+    """The កេស (cases) of every order in the sale journal(s), as rows like the production log:
+    Prod_Date, Bun="CASE", Pcs, Saved_At (= that day 12:00, so a count saved in the morning still takes that day off)."""
+    import openpyxl
+    out = []
+    m = _mem().setdefault("case_cache", {})
+    for n in journal_names_for(75):
+        try:
+            data, rev = _read_sub(n) if "/" in n else read_bytes(n, max_age=20)
+        except Exception:
+            continue
+        if data is None:
+            continue
+        hit = m.get(n)
+        if hit and hit[0] == rev:
+            out.extend(hit[1]); continue
+        rows = []
+        try:
+            wb = openpyxl.load_workbook(io.BytesIO(data), read_only=True, data_only=True)
+            ws = wb["DAILY SALE JOUNAL"] if "DAILY SALE JOUNAL" in wb.sheetnames else wb.worksheets[0]
+            ci, hdr_row = None, None
+            for i, r in enumerate(ws.iter_rows(min_row=1, max_row=12, values_only=True), start=1):
+                vals = [str(v).strip() if v is not None else "" for v in r]
+                if "កេស" in vals and any(v == "N1" for v in vals):
+                    ci, hdr_row = vals.index("កេស"), i
+                    break
+            if ci is not None:
+                for r in ws.iter_rows(min_row=hdr_row + 1, values_only=True):
+                    d, cust = r[0], r[1] if len(r) > 1 else None
+                    if not cust or not isinstance(d, (datetime, date)) or len(r) <= ci:
+                        continue
+                    q = _num(r[ci])
+                    if q > 0:
+                        dd = d.date() if isinstance(d, datetime) else d
+                        rows.append((dd.isoformat(), "CASE", float(q), f"{dd.isoformat()} 12:00:00"))
+            wb.close()
+        except Exception as e:
+            log_error("journal cases", e) if "log_error" in globals() else None
+        m[n] = (rev, rows)
+        out.extend(rows)
+    df = pd.DataFrame(out, columns=["Prod_Date", "Bun", "Pcs", "Saved_At"])
+    if df.empty:
+        return df
+    return df.groupby(["Prod_Date", "Bun"], as_index=False).agg(Pcs=("Pcs", "sum"), Saved_At=("Saved_At", "first"))
 
 def page_paper(cfg, can_edit, me):
     st.subheader("📄 Paper stock — ក្រដាសទ្រាប់នំ")
@@ -3166,6 +3289,421 @@ def page_paper(cfg, can_edit, me):
                                                                       "basis": bs, "check_every": ce}))
                     audit("paper settings saved", f"{len(types)} paper(s), delivery {ld} d, keep {kd} d")
                     st.session_state["paper_flash"] = "✅ Paper settings saved."
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
+
+
+
+def page_case(cfg, can_edit, me):
+    st.subheader("📦 Case stock — ស្តុកកេស")
+    pc = paper_cfg(cfg, "case")
+    _prod, _c, _a, _s, names, _buns = get_data(cfg)
+    prod, buns = journal_cases(cfg), ["CASE"]            # usage = the កេស column of the sale journal
+    moves, _r = read_csv(CASE_FILE, CASE_COLS)
+    t = today_kh()
+    hd = int(pc.get("habit_days", 30) or 30)
+    use = paper_use(cfg, prod, buns, t, days=hd, key="case")
+    own_week = {k: float(_num(v)) for k, v in (pc.get("own_week") or {}).items() if _num(v) > 0}
+    state = paper_state(cfg, prod, buns, moves.rename(columns={"Case": "Paper", "Cases": "Sheets", "Bundles": "Packs"}), t, key="case")
+    for _stt in state.values():
+        _stt["open_orders"] = _stt["open_orders"].rename(columns={"Paper": "Case", "Sheets": "Cases", "Packs": "Bundles"})
+    cap = float(cfg.get("max_prod_per_day") or 0)
+    lead, keep, cover = int(pc["lead_days"]), int(pc["keep_days"]), int(pc["order_days"])
+    wd = cfg.get("prod_days_default", [0, 1, 2, 3, 4, 5]) or [0, 1, 2, 3, 4, 5]
+    pdays_week = max(len(wd), 1)
+    lastchk, due, late = paper_check_due(cfg, moves, t, key="case")
+    every_w = "week" if pc.get("check_every", "week") == "week" else "month"
+    if lastchk is None:
+        st.info("📦 First case check: count all cases once (✏️ Stock in / available now, below).")
+    elif late:
+        st.warning(f"📦 Time for the {every_w}ly case check (last check {lastchk:%d %b}). Type ✏️ Available now below — "
+                   "the app shows what it expected, so you see the waste.")
+    else:
+        st.caption(f"🔗 Cases are taken off every day from 🧾 the sale journal. Next check (once a {every_w}): "
+                   f"**{due:%a %d %b}** · last check {lastchk:%d %b}.")
+    st.caption(f"Case used = the cases in the sale journal (កេស column). Delivery takes **{lead} days**; keep at least "
+               f"**{keep} days** of sales in stock; each order covers **{cover} days**. "
+               + (f"Based on the **sales habit** of the last **{hd} days**." if pc.get("basis") != "capacity"
+                  else f"Based on **full production** ({int(cap):,} pcs a day)."))
+    show_flash("case_flash")
+    rows, info = [], {}
+    order_rank = {"🔴": 0, "🟠": 1, "🟡": 2, "⚪": 3, "🟢": 4}
+    for name, stt in state.items():
+        ty = stt["type"]
+        per_pack = max(float(_num(ty.get("per_pack", 1000))), 1.0)
+        habit, ndays = use.get(name, ({i: 0.0 for i in range(7)}, 0))
+        app_week = sum(habit.values())
+        if name in own_week:                                       # ✏️ your own use / week (keeps the weekday shape)
+            habit = ({k: v * own_week[name] / app_week for k, v in habit.items()} if app_week > 0
+                     else {k: own_week[name] / 7 for k in range(7)})
+        if pc.get("basis") == "capacity" and cap and sum(habit.values()) > 0:     # same habit, full production
+            prod_days_ = max(sum(1 for v in habit.values() if v > 0), 1)
+            f = cap * float(_num(ty.get("per_bun", 1)) or 1) * _cap_share(cfg, prod, buns, ty, t) * prod_days_ \
+                / sum(habit.values())
+            habit = {k: v * f for k, v in habit.items()}
+        week = sum(habit.values())
+        per_cday = week / 7                                        # per calendar day, Sundays and all
+        per_pday = week / max(sum(1 for v in habit.values() if v > 0), 1)
+        today_done = (not prod.empty) and (prod["Prod_Date"].map(_day) == t).any()
+        start = t + timedelta(days=1) if today_done else t        # today's production already taken off?
+        stock, onord = max(stt["stock"], 0.0), stt["on_order"]
+        if per_cday > 0:
+            days_left, run_out = _run_out(habit, start, stock)
+            days_left += (start - t).days
+        else:
+            days_left, run_out = None, None
+        need_keep = _need(habit, start, keep)
+        order_point = _need(habit, start, lead + keep)
+        target = _need(habit, start, lead + keep + cover)
+        week_more = _need(habit, start + timedelta(days=lead + keep), 7)
+        packs = int(math.ceil(max(target - stock - onord, 0) / per_pack))
+        if stt["last_count"] is None:
+            status = "⚪ No count yet"
+        elif per_cday <= 0:
+            status = "🟢 OK"
+        elif stock < need_keep and stock + onord < order_point:
+            status = "🔴 Less than 1 month — order now"
+        elif stock < need_keep:
+            status = "🟡 Less than 1 month until the order arrives"
+        elif stock + onord < order_point:
+            status = "🟠 Order now from the supplier"
+        elif stock + onord < order_point + week_more:
+            status = "🟡 Order soon (within a week)"
+        else:
+            status = "🟢 OK"
+        order_by = None
+        if per_cday > 0:                                           # last day stock + on order still covers delivery + keep
+            for i in range(400):
+                if stock + onord - _need(habit, start, i) < _need(habit, start + timedelta(days=i), lead + keep):
+                    order_by = start + timedelta(days=max(i - 1, 0))
+                    break
+        need_order = stt["last_count"] is not None and per_cday > 0 and packs > 0 and stock + onord < order_point + week_more
+        info[name] = dict(stt=stt, ty=ty, per_pack=per_pack, per_pday=per_pday, per_cday=per_cday, stock=stock,
+                          habit=habit, week=week, start=start, app_week=app_week, own=name in own_week,
+                          onord=onord, days_left=days_left, need_keep=need_keep, order_point=order_point,
+                          target=target, packs=packs, status=status, run_out=run_out, order_by=order_by,
+                          need_order=need_order, ndays=ndays)
+        rows.append({"Case": name, "Buns": ", ".join(_paper_buns(ty, buns)) if str(ty.get("buns", "all")).lower() != "all"
+                     else "all", "Status": status, "In stock (cases)": int(stock),
+                     "Days left": round(days_left) if days_left is not None and stt["last_count"] is not None else None,
+                     "Runs out": f"{run_out:%d %b}" if run_out and stt["last_count"] is not None else "-",
+                     "On order": int(onord), "Use / week": int(week), "Use / 30 days": int(per_cday * 30),
+                     "✏️": "✏️" if name in own_week else "",
+                     "Order now (bundles)": packs if need_order else 0,
+                     "Order by": f"{order_by:%d %b}" if order_by and stt["last_count"] is not None else "-"})
+    tab = pd.DataFrame(rows)
+    tab["_r"] = tab["Status"].map(lambda x: order_rank.get(x[:1], 5))
+    tab = tab.sort_values(["_r", "Days left"], na_position="last").drop(columns="_r")
+    n_red = sum(1 for v in info.values() if v["need_order"])
+    if n_red:
+        st.error(f"🛒 **{n_red} case(s) to order now:** " + " · ".join(
+            f"{k} **{v['packs']:,} bundles**" for k, v in info.items() if v["need_order"]))
+    elif all(v["stt"]["last_count"] is not None for v in info.values()):
+        st.success("✅ All cases have enough stock for now.")
+    st.dataframe(tab, hide_index=True, width="stretch", column_config={
+        "Case": st.column_config.TextColumn("Case"), "Buns": st.column_config.TextColumn("Buns"),
+        "In stock (cases)": st.column_config.NumberColumn("In stock (cases)", format="%d"),
+        "Days left": st.column_config.NumberColumn("Days left", format="%d"),
+        "Runs out": st.column_config.TextColumn("Runs out"),
+        "On order": st.column_config.NumberColumn("On order", format="%d"),
+        "Use / week": st.column_config.NumberColumn("Use / week", format="%d"),
+        "Use / 30 days": st.column_config.NumberColumn("Use / 30 days", format="%d"),
+        "Order now (bundles)": st.column_config.NumberColumn("Order now (bundles)", format="%d"),
+        "Order by": st.column_config.TextColumn("Order by"),
+        "Status": st.column_config.TextColumn("Status", width="medium")})
+    if any(v["stt"]["last_count"] is None for v in info.values()):
+        st.info("Count the case once (✏️ Stock in / available now, below) — from then on the app takes off what is sent out.")
+    st.caption("Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, buns made only "
+               "on some days); days left and runs out go day by day with it. ✏️ = your own use / week.")
+    with st.expander("✏️ Adjust case use (flexible)" + (f" · {len(own_week)} set by you" if own_week else "")):
+        fn_ = st.session_state.get("case_fn", 0)
+        f1, f2 = st.columns([1, 2])
+        hd_new = f1.selectbox("🗓️ Habit from the last", [7, 14, 30, 60, 90], index=[7, 14, 30, 60, 90].index(hd)
+                              if hd in (7, 14, 30, 60, 90) else 2, key=f"case_hd_{fn_}",
+                              format_func=lambda x: f"{x} days", disabled=not can_edit)
+        f2.caption("Short (7–14 days) follows a new habit fast; long (60–90 days) is steadier. Type ✏️ your use / week "
+                   "for a case when you know sales will change (more orders, a new customer…); empty = the app's "
+                   "habit. Your number keeps the weekday shape.")
+        odf = pd.DataFrame([{"Case": nm, "App / week": int(info[nm]["app_week"]),
+                             "✏️ Your use / week": int(own_week[nm]) if nm in own_week else None} for nm in info])
+        oed = st.data_editor(odf, hide_index=True, width="stretch", key=f"case_own_{fn_}",
+                             disabled=["Case", "App / week"] if can_edit else True, column_config={
+                                 "App / week": st.column_config.NumberColumn("App / week", format="%d"),
+                                 "✏️ Your use / week": st.column_config.NumberColumn(
+                                     "✏️ Your use / week", min_value=0, step=500, format="%d",
+                                     help="empty = the app's habit")})
+        if can_edit:
+            g1, g2 = st.columns(2)
+            if g1.button("💾 Save", key=f"case_own_save_{fn_}", type="primary"):
+                ow = {r["Case"]: int(_num(r["✏️ Your use / week"])) for r in oed.to_dict("records")
+                      if _num(r["✏️ Your use / week"]) > 0}
+                try:
+                    def _chp(c):
+                        c.setdefault("case", {})
+                        c["case"] = {**paper_cfg(c, "case"), "own_week": ow, "habit_days": int(hd_new)}
+                    update_settings(_chp)
+                    audit("case use adjusted", f"habit {hd_new} days · " + ", ".join(f"{k} {v:,}/week" for k, v in ow.items()))
+                    st.session_state["case_fn"] = fn_ + 1
+                    st.session_state["case_flash"] = "✅ Saved — the case forecast uses it now."
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
+            if g2.button("↺ Use the app's habit for all", key=f"case_own_clear_{fn_}", disabled=not own_week):
+                try:
+                    update_settings(lambda c: c.__setitem__("case", {**paper_cfg(c, "case"), "own_week": {}}))
+                    st.session_state["case_fn"] = fn_ + 1
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
+    for name in tab["Case"]:
+        v = info[name]
+        stt, per_cday = v["stt"], v["per_cday"]
+        with st.expander(f"{v['status'][:1]} {name} — {int(v['stock']):,} cases"
+                         + (f" · {v['days_left']:,.0f} days" if v["days_left"] is not None and stt["last_count"] is not None else "")):
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("📦 In stock now", f"{int(v['stock']):,}", f"{v['stock'] / v['per_pack']:,.1f} bundles", delta_color="off")
+            c2.metric("📆 Lasts", f"{v['days_left']:,.0f} days" if v["days_left"] is not None else "-",
+                      f"until {v['run_out']:%d %b %Y}" if v["run_out"] else "", delta_color="off")
+            c3.metric("🏭 Used / week", f"{int(v['week']):,}", f"{int(per_cday * 30):,} in 30 days", delta_color="off")
+            c4.metric("🚚 On order", f"{int(v['onord']):,}", f"{len(stt['open_orders'])} order(s)", delta_color="off")
+            if stt["last_count"] is None:
+                st.info("Count the case once (✏️ Stock in / available now, below) — from then on the app takes off what is sent out.")
+            elif v["per_cday"] <= 0:
+                st.info("No sales in the journal in this time, so the app cannot tell how fast the case goes — type "
+                        "✏️ your use / week in ✏️ Adjust case use.")
+            else:
+                arrive = t + timedelta(days=lead)
+                hb = v["habit"]
+                at_arrival = max(v["stock"] - _need(hb, v["start"], lead) + v["onord"], 0)
+                d_then = _run_out(hb, arrive, at_arrival)[0]
+                d_after = _run_out(hb, arrive, at_arrival + v["packs"] * v["per_pack"])[0]
+                if v["need_order"]:
+                    st.warning(f"🛒 **Order {v['packs']:,} bundles ({v['packs'] * v['per_pack']:,.0f} cases) now.** "
+                               f"It arrives about **{arrive:%d %b}**; you will have about "
+                               f"**{d_then:,} days** left then, and "
+                               f"**{d_after:,} days** after it arrives.")
+                else:
+                    st.success(f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** "
+                               f"(when stock + on order drops under {int(v['order_point']):,} cases = {lead} days delivery "
+                               f"+ {keep} days kept).")
+                W_ = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+                st.caption(f"🗓️ Habit · {hd} days" + (" · ✏️ your use / week" if v["own"] else "") + ": "
+                           + " · ".join(f"{W_[i]} {int(v['habit'][i]):,}" for i in range(7)))
+                st.caption(f"Keep at least {int(v['need_keep']):,} cases ({keep} days). Order point {int(v['order_point']):,}. "
+                           f"After an order: {int(v['target']):,} ({lead + keep + cover} days). "
+                           f"From {v['ndays']} sales day(s) in the last {hd} days"
+                           + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
+                              f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
+            if len(stt["open_orders"]):
+                st.markdown("**🚚 Open orders**")
+                st.dataframe(stt["open_orders"][["Date", "Bundles", "Cases", "Expected", "Note"]], hide_index=True, width="stretch")
+
+    if can_edit:
+        st.markdown("---")
+        cn = st.session_state.get("case_cn", 0)
+        with st.expander("✏️ Stock in / available now (all cases)",
+                         expanded=any(v["stt"]["last_count"] is None for v in info.values()) or late):
+            cdate = st.date_input("Date", value=t, max_value=t, key=f"cpcd_{cn}", format="DD/MM/YYYY")
+            cdf = pd.DataFrame([{"Case": ty["name"],
+                                 "App says now (cases)": int(info[ty["name"]]["stock"])
+                                 if info[ty["name"]]["stt"]["last_count"] is not None else None,
+                                 "➕ Stock in (bundles)": None,
+                                 "✏️ Available now (bundles)": None, "+ loose cases": None,
+                                 "Cases per bundle": int(_num(ty.get("per_pack", 1000)))} for ty in pc["types"]])
+            ced = st.data_editor(cdf, hide_index=True, width="stretch", key=f"cpcg_{cn}",
+                                 disabled=["Case", "App says now (cases)", "Cases per bundle"], column_config={
+                                     "App says now (cases)": st.column_config.NumberColumn(
+                                         "App says now (cases)", format="%d",
+                                         help="stock of the last check + deliveries − what was sent out since"),
+                                     "➕ Stock in (bundles)": st.column_config.NumberColumn(
+                                         "➕ Stock in (bundles)", min_value=0, step=1, format="%d",
+                                         help="case that came in: added to the stock"),
+                                     "✏️ Available now (bundles)": st.column_config.NumberColumn(
+                                         "✏️ Available now (bundles)", min_value=0, step=1, format="%d",
+                                         help="what you counted: the stock is set to this (weekly / monthly check)"),
+                                     "+ loose cases": st.column_config.NumberColumn(min_value=0, step=100, format="%d")})
+            st.caption("➕ Stock in adds case that arrived (the oldest open order is marked received). ✏️ Available now sets "
+                       "the stock to what you counted. Leave a case empty to change nothing for it.")
+            if st.button("💾 Save", key=f"cpcs_{cn}", type="primary"):
+                isnum = lambda v: v is not None and not (isinstance(v, float) and pd.isna(v))
+                base_t = now_kh()
+                new, txt = [], []
+                for r in ced.to_dict("records"):
+                    per = int(_num(r["Cases per bundle"]) or 1)
+                    name = r["Case"]
+                    if isnum(r["➕ Stock in (bundles)"]) and int(_num(r["➕ Stock in (bundles)"])) > 0:
+                        pk = int(_num(r["➕ Stock in (bundles)"]))
+                        oo = info[name]["stt"]["open_orders"]
+                        oid = str(oo.sort_values("Date").iloc[0]["Entry_Id"]) if len(oo) else ""
+                        new.append({"Saved_At": base_t.strftime("%Y-%m-%d %H:%M:%S"), "Date": cdate.isoformat(),
+                                    "Case": name, "Kind": "received", "Bundles": pk, "Cases": pk * per, "Expected": "",
+                                    "Order_Id": oid, "By": me, "Note": "", "Entry_Id": uuid.uuid4().hex[:10]})
+                        txt.append(f"{name} +{pk * per:,}")
+                    if isnum(r["✏️ Available now (bundles)"]) or isnum(r["+ loose cases"]):
+                        pk, lo = int(_num(r["✏️ Available now (bundles)"])), int(_num(r["+ loose cases"]))
+                        sh = pk * per + lo
+                        exp_ = r.get("App says now (cases)")
+                        if isnum(exp_) and isnum(r["➕ Stock in (bundles)"]):
+                            exp_ = int(exp_) + int(_num(r["➕ Stock in (bundles)"])) * per
+                        note_ = f"app said {int(exp_):,} · difference {sh - int(exp_):+,}" if isnum(exp_) else ""
+                        new.append({"Saved_At": (base_t + timedelta(seconds=1)).strftime("%Y-%m-%d %H:%M:%S"),
+                                    "Date": cdate.isoformat(), "Case": name, "Kind": "count", "Bundles": pk, "Cases": sh,
+                                    "Expected": "", "Order_Id": "", "By": me, "Note": note_,
+                                    "Entry_Id": uuid.uuid4().hex[:10]})
+                        txt.append(f"{name} = {sh:,}" + (f" ({note_.split('difference ')[-1]})" if note_ else ""))
+                if not new:
+                    st.error("Type the bundles of at least one case.")
+                else:
+                    try:
+                        modify_csv(CASE_FILE, CASE_COLS, lambda df: pd.concat([df, pd.DataFrame(new)], ignore_index=True))
+                        audit("case stock in / count", ", ".join(txt))
+                        st.session_state["case_cn"] = cn + 1
+                        st.session_state["case_flash"] = "✅ Saved: " + " · ".join(txt)
+                    except Exception as e:
+                        st.error(f"⚠️ Not saved: {e}")
+                        st.stop()
+                    _rerun_here()
+        kinds = list(PAPER_KINDS)
+        n = st.session_state.get("case_n", 0)
+        with st.form(f"case_form_{n}"):
+            st.markdown("**✏️ One line: an order, a delivery or case used / damaged**")
+            a1, a2, a3 = st.columns(3)
+            kind = a1.selectbox("What", kinds, format_func=lambda k: PAPER_KINDS[k], key=f"cpk_{n}")
+            paper = a2.selectbox("Case", [ty["name"] for ty in pc["types"]], key=f"cpp_{n}")
+            d = a3.date_input("Date", value=t, max_value=t + timedelta(days=1), key=f"cpd_{n}", format="DD/MM/YYYY")
+            b1, b2, b3 = st.columns(3)
+            packs_in = b1.number_input("Bundles", min_value=0, max_value=1000000, step=1, key=f"cpq_{n}")
+            loose = b2.number_input("+ loose cases", min_value=0, max_value=10000000, step=100, key=f"cpl_{n}")
+            exp = b3.date_input("Expected arrival (orders)", value=t + timedelta(days=lead), key=f"cpe_{n}",
+                                format="DD/MM/YYYY")
+            opens = [(r["Entry_Id"], f"{r['Date']} · {int(_num(r['Cases'])):,} cases · {r['Note'] or ''}")
+                     for _i, r in state[paper]["open_orders"].iterrows()] if paper in state else []
+            link = st.selectbox("Delivery of which order (✅ Received)", ["—"] + [o[0] for o in opens],
+                                format_func=lambda x: "— not linked —" if x == "—" else dict(opens).get(x, x),
+                                key=f"cpo_{n}")
+            note = st.text_input("Note", key=f"cpn_{n}", max_chars=120)
+            ok = st.form_submit_button("💾 Save", type="primary")
+        if ok:
+            ty = [x for x in pc["types"] if x["name"] == paper][0]
+            sheets = int(packs_in) * int(_num(ty.get("per_pack", 1000)) or 1) + int(loose)
+            if sheets <= 0 and kind != "count":
+                st.error("Type how many bundles or cases.")
+            else:
+                row = {"Saved_At": now_kh().strftime("%Y-%m-%d %H:%M:%S"), "Date": d.isoformat(), "Case": paper,
+                       "Kind": kind, "Bundles": int(packs_in), "Cases": sheets,
+                       "Expected": exp.isoformat() if kind == "ordered" else "",
+                       "Order_Id": link if (kind == "received" and link != "—") else "", "By": me, "Note": note,
+                       "Entry_Id": uuid.uuid4().hex[:10]}
+                try:
+                    modify_csv(CASE_FILE, CASE_COLS, lambda df: pd.concat([df, pd.DataFrame([row])], ignore_index=True))
+                    audit("case " + kind, f"{case}: {cases:,} cases")
+                    st.session_state["case_n"] = n + 1
+                    st.session_state["case_flash"] = f"✅ Saved: {PAPER_KINDS[kind]} {cases:,} cases of {case}."
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
+    if not moves.empty:
+        with st.expander(f"🕘 Case history ({len(moves)})" + (" · ✏️ edit" if can_edit else "")):
+            h = moves.copy()
+            h["What"] = h["Kind"].map(lambda k: PAPER_KINDS.get(k, k))
+            h = h.sort_values(["Date", "Saved_At"], ascending=False).reset_index(drop=True)
+            h["_date"] = h["Date"].map(_day)
+            h["_p"] = h["Bundles"].map(_num).astype(int)
+            h["_s"] = h["Cases"].map(_num).astype(int)
+            view = pd.DataFrame({"Date": h["_date"], "Case": h["Case"], "What": h["What"], "Bundles": h["_p"],
+                                 "Cases": h["_s"], "Note": h["Note"].fillna(""), "By": h["By"], "🗑️ Delete": False})
+            if not can_edit:
+                st.dataframe(view.drop(columns="🗑️ Delete"), hide_index=True, width="stretch")
+            else:
+                hn = st.session_state.get("case_hn", 0)
+                hed = st.data_editor(view, hide_index=True, width="stretch", key=f"case_hist_{hn}",
+                                     disabled=["Case", "What", "By"], column_config={
+                                         "Date": st.column_config.DateColumn("Date", format="DD/MM/YYYY"),
+                                         "Bundles": st.column_config.NumberColumn("Bundles", min_value=0, step=1, format="%d"),
+                                         "Cases": st.column_config.NumberColumn("Cases", min_value=0, step=100, format="%d"),
+                                         "🗑️ Delete": st.column_config.CheckboxColumn("🗑️ Delete")})
+                st.caption("Fix a wrong stock in, count or order here: change the bundles (cases follow) or the cases, "
+                           "or tick 🗑️ to delete the line, then press 💾 Save changes.")
+                if st.button("💾 Save changes", key=f"case_hist_save_{hn}"):
+                    per_of = {ty["name"]: int(_num(ty.get("per_pack", 1000)) or 1) for ty in pc["types"]}
+                    edits, dels = {}, set()
+                    for i_, r in hed.iterrows():
+                        o_ = h.loc[i_]
+                        eid = str(o_["Entry_Id"])
+                        if bool(r["🗑️ Delete"]):
+                            dels.add(eid)
+                            continue
+                        pk, sh = int(_num(r["Bundles"])), int(_num(r["Cases"]))
+                        if pk != int(o_["_p"]) and sh == int(o_["_s"]):   # packs changed: sheets follow (loose kept)
+                            per = per_of.get(o_["Case"], 1000)
+                            sh = pk * per + max(int(o_["_s"]) - int(o_["_p"]) * per, 0)
+                        d_ = r["Date"]
+                        ch = {}
+                        if d_ is not None and d_ != o_["_date"]:
+                            ch["Date"] = pd.Timestamp(d_).date().isoformat()
+                        if pk != int(o_["_p"]):
+                            ch["Bundles"] = pk
+                        if sh != int(o_["_s"]):
+                            ch["Cases"] = sh
+                        if str(r["Note"] or "") != str(o_["Note"] if isinstance(o_["Note"], str) else ""):
+                            ch["Note"] = str(r["Note"] or "")
+                        if ch:
+                            edits[eid] = ch
+                    if not edits and not dels:
+                        st.info("Nothing changed.")
+                    else:
+                        def _ch(df):
+                            df = df[~df["Entry_Id"].astype(str).isin(dels)].copy()
+                            for eid, ch in edits.items():
+                                m_ = df["Entry_Id"].astype(str) == eid
+                                for k_, v_ in ch.items():
+                                    df.loc[m_, k_] = v_
+                            return df
+                        try:
+                            modify_csv(CASE_FILE, CASE_COLS, _ch)
+                            audit("case history edited", f"{len(edits)} changed, {len(dels)} deleted")
+                            st.session_state["case_hn"] = hn + 1
+                            st.session_state["case_flash"] = f"✅ Saved: {len(edits)} line(s) changed, {len(dels)} deleted."
+                        except Exception as e:
+                            st.error(f"⚠️ Not saved: {e}")
+                            st.stop()
+                        _rerun_here()
+    if st.session_state.get("p_role") == "admin":
+        with st.expander("⚙️ Case settings (Admin)"):
+            tdf = pd.DataFrame([{"Case": x["name"], "Used for buns": x.get("buns", "all"),
+                                 "Cases per bun": float(_num(x.get("per_bun", 1))),
+                                 "Cases per bundle": int(_num(x.get("per_pack", 1000)))} for x in pc["types"]])
+            ed = st.data_editor(tdf, hide_index=True, num_rows="dynamic", width="stretch", key="case_types",
+                                column_config={"Used for buns": st.column_config.TextColumn(
+                                    help="all, or bun codes like N1, N2"),
+                                    "Cases per bun": st.column_config.NumberColumn(min_value=0, step=0.5),
+                                    "Cases per bundle": st.column_config.NumberColumn(min_value=1, step=50)})
+            s1, s2, s3, s4 = st.columns(4)
+            ld = s1.number_input("🚚 Delivery (days)", 1, 180, lead, key="case_lead")
+            kd = s2.number_input("🛡️ Keep at least (days)", 1, 180, keep, key="case_keep")
+            od = s3.number_input("📦 One order covers (days)", 1, 365, cover, key="case_cover")
+            bs = s4.radio("Use per day from", ["average", "capacity"], horizontal=True,
+                          index=0 if pc.get("basis") != "capacity" else 1, key="case_basis",
+                          format_func=lambda x: "📊 Average sales (last month)" if x == "average" else "🏭 Full production / day")
+            ce = st.radio("📦 Check (count) the case", ["week", "month"], horizontal=True,
+                          index=0 if pc.get("check_every", "week") == "week" else 1, key="case_every",
+                          format_func=lambda x: "once a week" if x == "week" else "once a month")
+            if st.button("💾 Save case settings", key="case_set_save"):
+                types = [{"name": str(r["Case"]).strip(), "buns": str(r["Used for buns"] or "all").strip(),
+                          "per_bun": float(_num(r["Cases per bun"]) or 1),
+                          "per_pack": int(_num(r["Cases per bundle"]) or 1000)}
+                         for r in ed.to_dict("records") if str(r.get("Case") or "").strip()]
+                try:
+                    update_settings(lambda c: c.__setitem__("case", {**paper_cfg(c, "case"), "types": types, "lead_days": int(ld),
+                                                                      "keep_days": int(kd), "order_days": int(od),
+                                                                      "basis": bs, "check_every": ce}))
+                    audit("case settings saved", f"{len(types)} case(s), delivery {ld} d, keep {kd} d")
+                    st.session_state["case_flash"] = "✅ Case settings saved."
                 except Exception as e:
                     st.error(f"⚠️ Not saved: {e}")
                     st.stop()
@@ -6713,7 +7251,7 @@ my_tasks_banner(cfg, me)
 bot_tick(cfg)                                       # 🤖 checks / repairs the data files by itself (every 15 min)
 if me_role == "admin":
     bot_banner()
-pages = ["📊 Live stock", "🏭 Log production", "📦 Stock count", "📄 Paper stock", "🧊 3D rooms", "📋 Tasks",
+pages = ["📊 Live stock", "🏭 Log production", "📦 Stock count", "📄 Paper stock", "📦 Case stock", "🧊 3D rooms", "📋 Tasks",
          "📅 Next week plan", "🕘 History"]
 if me_role == "admin":
     pages += ["🤖 Bot", "⚙️ Settings"]
@@ -6754,6 +7292,8 @@ elif page == "📅 Next week plan":
     st.fragment(guarded(page_plan, page))(cfg, can_edit)
 elif page == "📄 Paper stock":
     st.fragment(guarded(page_paper, page))(cfg, can_edit, me)
+elif page == "📦 Case stock":
+    st.fragment(guarded(page_case, page))(cfg, can_edit, me)
 elif page == "🧊 3D rooms":
     st.fragment(guarded(page_rooms, page))(cfg)
 elif page == "📋 Tasks":
