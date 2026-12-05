@@ -1049,21 +1049,21 @@ KM = {
     "Case used = the cases in the sale journal (កេស column). Delivery takes": "កេសប្រើ = ការលក់ដែលបានកត់ × កេសក្នុងមួយនំ។ ការដឹកចំណាយពេល",
     "days** of sales in stock; each order covers": "ថ្ងៃ** នៃការលក់ក្នុងស្តុក; ការបញ្ជាទិញម្តងគ្រប់",
     "🟠 Order now from the supplier": "🟠 បញ្ជាទិញឥឡូវ",
-    "bundles": "ចង",
+    "bundles": "ដុំ",
     "Count the case once (📦 Count below) — from then on the app takes off what is sent out.": "រាប់កេសម្តង (📦 រាប់ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការលក់ប្រើដោយខ្លួនឯង។",
     "No sales in the journal in the last 30 days, so the app cannot tell how fast the case goes.": "គ្មានការលក់កត់ក្នុង ៣០ ថ្ងៃចុងក្រោយ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើកេស។",
     "from the supplier now.**": "ឥឡូវ។**",
     "cases =": "កេស =",
     "sales day(s) in the last 30 days": "ថ្ងៃលក់ក្នុង ៣០ ថ្ងៃចុងក្រោយ",
     "Case": "កេស",
-    "Bundles": "ចង",
+    "Bundles": "ដុំ",
     "+ loose cases": "+ កេសរាយ",
-    "Type how many bundles or cases.": "វាយចំនួនចង ឬកេស។",
+    "Type how many bundles or cases.": "វាយចំនួនដុំ ឬកេស។",
     "cases of": "កេស",
     "🕘 Case history": "🕘 ប្រវត្តិកេស",
     "⚙️ Case settings (Admin)": "⚙️ ការកំណត់កេស (Admin)",
     "Cases per bun": "កេសក្នុងមួយនំ",
-    "Cases per bundle": "កេសក្នុងមួយចង",
+    "Cases per bundle": "កេសក្នុងមួយដុំ",
     "🚚 Delivery (days)": "🚢 ដឹក (ថ្ងៃ)",
     "📊 Average sales (last month)": "📊 ការលក់មធ្យម (ខែចុងក្រោយ)",
     "💾 Save case settings": "💾 រក្សាទុកការកំណត់កេស",
@@ -1072,12 +1072,12 @@ KM = {
     "case(s) to order now:": "កេសត្រូវបញ្ជាទិញឥឡូវ:",
     "✅ All cases have enough stock for now.": "✅ កេសទាំងអស់មានស្តុកគ្រប់គ្រាន់សម្រាប់ពេលនេះ។",
     "In stock (cases)": "ក្នុងស្តុក (កេស)",
-    "Order now (bundles)": "បញ្ជាទិញឥឡូវ (ចង)",
+    "Order now (bundles)": "បញ្ជាទិញឥឡូវ (ដុំ)",
     "Days left / runs out count all days; use per production day comes from 🧾 the sale journal.": "ថ្ងៃនៅសល់ / អស់នៅ គិតគ្រប់ថ្ងៃ; ការប្រើក្នុងមួយថ្ងៃលក់ មកពី 🧾 បញ្ជីលក់។",
     "cases": "កេស",
     "📦 Count all cases": "📦 រាប់កេសទាំងអស់",
     "Leave a case empty if you did not count it (its old count stays).": "ទុកទទេ បើមិនបានរាប់កេសនោះ (ការរាប់ចាស់នៅដដែល)។",
-    "Type the bundles of at least one case.": "វាយចំនួនចងយ៉ាងហោចណាស់កេសមួយ។",
+    "Type the bundles of at least one case.": "វាយចំនួនដុំយ៉ាងហោចណាស់កេសមួយ។",
     "case(s).": "កេស។",
     "weekly case check (last check": "ប្រចាំសប្តាហ៍ (ពិនិត្យចុងក្រោយ",
     "monthly case check (last check": "ប្រចាំខែ (ពិនិត្យចុងក្រោយ",
@@ -1087,14 +1087,14 @@ KM = {
     "📦 Check (count) the case": "📦 ពិនិត្យ (រាប់) កេស",
     "📄 Case check is due — open **📄 Case stock** and count all cases": "📄 ដល់ពេលពិនិត្យកេស — បើក **📄 ស្តុកកេស** ហើយរាប់កេសទាំងអស់",
     "✏️ Stock in / available now (all cases)": "✏️ ស្តុកចូល / ស្តុកមានឥឡូវ (កេសទាំងអស់)",
-    "➕ Stock in (bundles)": "➕ ស្តុកចូល (ចង)",
-    "✏️ Available now (bundles)": "✏️ មានឥឡូវ (ចង)",
+    "➕ Stock in (bundles)": "➕ ស្តុកចូល (ដុំ)",
+    "✏️ Available now (bundles)": "✏️ មានឥឡូវ (ដុំ)",
     "case that came in: added to the stock": "កេសដែលចូលមក (): បូកចូលស្តុក",
     "➕ Stock in adds case that arrived (the oldest open order is marked received). ✏️ Available now sets the stock to what you counted. Leave a case empty to change nothing for it.": "➕ ស្តុកចូល បូកកេសដែលមកដល់ (ការបញ្ជាទិញចាស់ជាងគេត្រូវបានសម្គាល់ថាបានទទួល)។ ✏️ មានឥឡូវ កំណត់ស្តុកទៅចំនួនដែលអ្នករាប់។ ទុកទទេ ដើម្បីមិនផ្លាស់ប្តូរកេសនោះ។",
     "**✏️ One line: an order, a delivery or case used / damaged**": "**✏️ មួយជួរ: ការបញ្ជាទិញ ការទទួល ឬកេសប្រើ / ខូច**",
     "📦 First case check: count all cases once (✏️ Stock in / available now, below).": "📦 ការពិនិត្យកេសលើកដំបូង: រាប់កេសទាំងអស់ម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម)។",
     "Count the case once (✏️ Stock in / available now, below) — from then on the app takes off what is sent out.": "រាប់កេសម្តង (✏️ ស្តុកចូល / ស្តុកមានឥឡូវ ខាងក្រោម) — បន្ទាប់មកកម្មវិធីដកចំនួនដែលការលក់ប្រើដោយខ្លួនឯង។",
-    "Fix a wrong stock in, count or order here: change the bundles (cases follow) or the cases, or tick 🗑️ to delete the line, then press 💾 Save changes.": "កែស្តុកចូល ការរាប់ ឬការបញ្ជាទិញដែលខុសនៅទីនេះ: ប្តូរចង (កេសប្តូរតាម) ឬកេស ឬធីក 🗑️ ដើម្បីលុបជួរ រួចចុច 💾 រក្សាទុកការកែ។",
+    "Fix a wrong stock in, count or order here: change the bundles (cases follow) or the cases, or tick 🗑️ to delete the line, then press 💾 Save changes.": "កែស្តុកចូល ការរាប់ ឬការបញ្ជាទិញដែលខុសនៅទីនេះ: ប្តូរដុំ (កេសប្តូរតាម) ឬកេស ឬធីក 🗑️ ដើម្បីលុបជួរ រួចចុច 💾 រក្សាទុកការកែ។",
     "Use follows the sales habit of the last 30 days from 🧾 the sale journal, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it.": "ការប្រើតាមទម្លាប់លក់ ៣០ ថ្ងៃចុងក្រោយពី 🧾 បញ្ជីលក់ តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។",
     "Based on the **sales habit** of the last": "គិតតាម **ទម្លាប់លក់** ចុងក្រោយ",
     "sales day(s) in the last": "ថ្ងៃលក់ក្នុងរយៈពេល",
@@ -1108,6 +1108,7 @@ KM = {
     "📦 Case stock — ស្តុកកេស": "📦 ស្តុកកេស",
     "the cases in the sale journal (កេស column)": "កេសក្នុងបញ្ជីលក់ (ជួរ កេស)",
     "Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, quiet days); days left and runs out go day by day with it. ✏️ = your own use / week.": "ការប្រើតាមទម្លាប់លក់ពី 🧾 បញ្ជីលក់ តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ ថ្ងៃលក់តិច); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។ ✏️ = ការប្រើ / សប្តាហ៍ របស់អ្នក។",
+    "✅ Enough for now — more than a year of stock.": "✅ គ្រប់គ្រាន់សម្រាប់ពេលនេះ — ស្តុកលើសពីមួយឆ្នាំ។",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -1400,7 +1401,7 @@ DEFAULT_SETTINGS = {
               "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week",
               "habit_days": 30, "own_week": {}},
     # 📦 cardboard cases (កេស), used once: the cases of each order in the sale journal are taken off
-    "case": {"types": [{"name": "កេស", "buns": "all", "per_bun": 1, "per_pack": 50}],
+    "case": {"types": [{"name": "កេស", "buns": "all", "per_bun": 1, "per_pack": 25}],
              "lead_days": 30, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week",
              "habit_days": 30, "own_week": {}},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
     "access_by_role": {"staff": "edit", "sales": "view", "viewer": "view"},   # automatic, by Supply Hub role
@@ -3072,8 +3073,9 @@ def page_paper(cfg, can_edit, me):
                                f"**{d_then:,} days** left then, and "
                                f"**{d_after:,} days** after it arrives.")
                 else:
-                    st.success(f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** "
-                               f"(when stock + on order drops under {int(v['order_point']):,} sheets = {lead} days delivery "
+                    st.success((f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** " if v["order_by"]
+                                else "✅ Enough for now — more than a year of stock. ")
+                               + f"(when stock + on order drops under {int(v['order_point']):,} sheets = {lead} days delivery "
                                f"+ {keep} days kept).")
                 W_ = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
                 st.caption(f"🗓️ Habit · {hd} days" + (" · ✏️ your use / week" if v["own"] else "") + ": "
@@ -3415,8 +3417,8 @@ def page_case(cfg, can_edit, me):
         "Status": st.column_config.TextColumn("Status", width="medium")})
     if any(v["stt"]["last_count"] is None for v in info.values()):
         st.info("Count the case once (✏️ Stock in / available now, below) — from then on the app takes off what is sent out.")
-    st.caption("Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, buns made only "
-               "on some days); days left and runs out go day by day with it. ✏️ = your own use / week.")
+    st.caption("Use follows the sales habit from 🧾 the sale journal, weekday by weekday (Sundays, quiet days); "
+               "days left and runs out go day by day with it. ✏️ = your own use / week.")
     with st.expander("✏️ Adjust case use (flexible)" + (f" · {len(own_week)} set by you" if own_week else "")):
         fn_ = st.session_state.get("case_fn", 0)
         f1, f2 = st.columns([1, 2])
@@ -3487,8 +3489,9 @@ def page_case(cfg, can_edit, me):
                                f"**{d_then:,} days** left then, and "
                                f"**{d_after:,} days** after it arrives.")
                 else:
-                    st.success(f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** "
-                               f"(when stock + on order drops under {int(v['order_point']):,} cases = {lead} days delivery "
+                    st.success((f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** " if v["order_by"]
+                                else "✅ Enough for now — more than a year of stock. ")
+                               + f"(when stock + on order drops under {int(v['order_point']):,} cases = {lead} days delivery "
                                f"+ {keep} days kept).")
                 W_ = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
                 st.caption(f"🗓️ Habit · {hd} days" + (" · ✏️ your use / week" if v["own"] else "") + ": "
