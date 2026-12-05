@@ -1018,6 +1018,25 @@ KM = {
     "Use follows the production habit of the last 30 days from 🏭 Log production, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it.":
         "ការប្រើតាមទម្លាប់ផលិត ៣០ ថ្ងៃចុងក្រោយពី 🏭 កត់ការផលិត តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។",
     "Mon": "ចន្ទ", "Tue": "អង្គារ", "Wed": "ពុធ", "Thu": "ព្រហ", "Fri": "សុក្រ", "Sat": "សៅរ៍", "Sun": "អាទិត្យ",
+    "Based on the **production habit** of the last": "គិតតាម **ទម្លាប់ផលិត** ចុងក្រោយ",
+    "🗓️ Habit": "🗓️ ទម្លាប់ផលិត",
+    "✏️ your use / week": "✏️ ការប្រើ / សប្តាហ៍ របស់អ្នក",
+    "production day(s) in the last": "ថ្ងៃផលិតក្នុងរយៈពេល",
+    "No production logged in this time, so the app cannot tell how fast the paper goes — type ✏️ your use / week in ✏️ Adjust paper use.":
+        "គ្មានការផលិតកត់ក្នុងរយៈពេលនេះ ដូច្នេះកម្មវិធីមិនដឹងល្បឿនប្រើក្រដាស — វាយ ✏️ ការប្រើ / សប្តាហ៍ ក្នុង ✏️ កែការប្រើក្រដាស។",
+    "Use follows the production habit from 🏭 Log production, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it. ✏️ = your own use / week.":
+        "ការប្រើតាមទម្លាប់ផលិតពី 🏭 កត់ការផលិត តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។ ✏️ = ការប្រើ / សប្តាហ៍ របស់អ្នក។",
+    "✏️ Adjust paper use (flexible)": "✏️ កែការប្រើក្រដាស (បត់បែន)",
+    "set by you": "កំណត់ដោយអ្នក",
+    "🗓️ Habit from the last": "🗓️ ទម្លាប់ផលិតពីរយៈពេលចុងក្រោយ",
+    "Short (7–14 days) follows a new habit fast; long (60–90 days) is steadier. Type ✏️ your use / week for a paper when you know production will change (more N22, a new customer…); empty = the app's habit. Your number keeps the weekday shape.":
+        "រយៈពេលខ្លី (៧–១៤ ថ្ងៃ) តាមទម្លាប់ថ្មីលឿន; រយៈពេលវែង (៦០–៩០ ថ្ងៃ) ស្ថិរជាង។ វាយ ✏️ ការប្រើ / សប្តាហ៍ សម្រាប់ក្រដាស ពេលអ្នកដឹងថាការផលិតនឹងប្តូរ (N22 ច្រើនជាងមុន អតិថិជនថ្មី…); ទទេ = ទម្លាប់របស់កម្មវិធី។ លេខរបស់អ្នករក្សារូបរាងថ្ងៃក្នុងសប្តាហ៍។",
+    "App / week": "កម្មវិធី / សប្តាហ៍",
+    "✏️ Your use / week": "✏️ ការប្រើ / សប្តាហ៍ របស់អ្នក",
+    "empty = the app's habit": "ទទេ = ទម្លាប់របស់កម្មវិធី",
+    "✅ Saved — the paper forecast uses it now.": "✅ បានរក្សាទុក — ការព្យាករណ៍ក្រដាសប្រើវាឥឡូវនេះ។",
+    "↺ Use the app's habit for all": "↺ ប្រើទម្លាប់របស់កម្មវិធីសម្រាប់ទាំងអស់",
+    "paper use adjusted": "បានកែការប្រើក្រដាស",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -1305,7 +1324,8 @@ DEFAULT_SETTINGS = {
                   ("N1", "ធំ"), ("N2", "តូច"), ("N21", "សាស៊ីវ"), ("N22", "សាច់មាន់"), ("N23", "ពងទាប្រៃ"), ("N3", "ត្រាវ"),
                   ("N31", "ពងមាន់"), ("N32", "សណ្ដែក"))]
               + [{"name": "ក្រដាស អត់ស្នូល", "buns": "N4, N41, N42, N43, N34", "per_bun": 1, "per_pack": 1000}],
-              "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week"},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
+              "lead_days": 21, "keep_days": 30, "order_days": 30, "basis": "average", "check_every": "week",
+              "habit_days": 30, "own_week": {}},      # 0 = no limit (the factory makes at most ~20,000 pcs a day)
     "access_by_role": {"staff": "edit", "sales": "view", "viewer": "view"},   # automatic, by Supply Hub role
     "access_override": {},          # username -> hidden / view / edit, only for people who differ from their role
     "access_default": "view",
@@ -2747,7 +2767,9 @@ def page_paper(cfg, can_edit, me):
     prod, _c, _a, _s, names, buns = get_data(cfg)
     moves, _r = read_csv(PAPER_FILE, PAPER_COLS)
     t = today_kh()
-    use = paper_use(cfg, prod, buns, t)
+    hd = int(pc.get("habit_days", 30) or 30)
+    use = paper_use(cfg, prod, buns, t, days=hd)
+    own_week = {k: float(_num(v)) for k, v in (pc.get("own_week") or {}).items() if _num(v) > 0}
     state = paper_state(cfg, prod, buns, moves, t)
     cap = float(cfg.get("max_prod_per_day") or 0)
     lead, keep, cover = int(pc["lead_days"]), int(pc["keep_days"]), int(pc["order_days"])
@@ -2765,7 +2787,7 @@ def page_paper(cfg, can_edit, me):
                    f"**{due:%a %d %b}** · last check {lastchk:%d %b}.")
     st.caption(f"Paper used = production logged × papers per bun. Vietnam delivery takes **{lead} days**; keep at least "
                f"**{keep} days** of production in stock; each order covers **{cover} days**. "
-               + ("Based on the **average production** of the last month (30 days)." if pc.get("basis") != "capacity"
+               + (f"Based on the **production habit** of the last **{hd} days**." if pc.get("basis") != "capacity"
                   else f"Based on **full production** ({int(cap):,} pcs a day)."))
     show_flash("paper_flash")
     rows, info = [], {}
@@ -2774,6 +2796,10 @@ def page_paper(cfg, can_edit, me):
         ty = stt["type"]
         per_pack = max(float(_num(ty.get("per_pack", 1000))), 1.0)
         habit, ndays = use.get(name, ({i: 0.0 for i in range(7)}, 0))
+        app_week = sum(habit.values())
+        if name in own_week:                                       # ✏️ your own use / week (keeps the weekday shape)
+            habit = ({k: v * own_week[name] / app_week for k, v in habit.items()} if app_week > 0
+                     else {k: own_week[name] / 7 for k in range(7)})
         if pc.get("basis") == "capacity" and cap and sum(habit.values()) > 0:     # same habit, full production
             prod_days_ = max(sum(1 for v in habit.values() if v > 0), 1)
             f = cap * float(_num(ty.get("per_bun", 1)) or 1) * _cap_share(cfg, prod, buns, ty, t) * prod_days_ \
@@ -2817,7 +2843,7 @@ def page_paper(cfg, can_edit, me):
                     break
         need_order = stt["last_count"] is not None and per_cday > 0 and packs > 0 and stock + onord < order_point + week_more
         info[name] = dict(stt=stt, ty=ty, per_pack=per_pack, per_pday=per_pday, per_cday=per_cday, stock=stock,
-                          habit=habit, week=week, start=start,
+                          habit=habit, week=week, start=start, app_week=app_week, own=name in own_week,
                           onord=onord, days_left=days_left, need_keep=need_keep, order_point=order_point,
                           target=target, packs=packs, status=status, run_out=run_out, order_by=order_by,
                           need_order=need_order, ndays=ndays)
@@ -2826,6 +2852,7 @@ def page_paper(cfg, can_edit, me):
                      "Days left": round(days_left) if days_left is not None and stt["last_count"] is not None else None,
                      "Runs out": f"{run_out:%d %b}" if run_out and stt["last_count"] is not None else "-",
                      "On order": int(onord), "Use / week": int(week), "Use / 30 days": int(per_cday * 30),
+                     "✏️": "✏️" if name in own_week else "",
                      "Order now (packs)": packs if need_order else 0,
                      "Order by": f"{order_by:%d %b}" if order_by and stt["last_count"] is not None else "-"})
     tab = pd.DataFrame(rows)
@@ -2850,8 +2877,50 @@ def page_paper(cfg, can_edit, me):
         "Status": st.column_config.TextColumn("Status", width="medium")})
     if any(v["stt"]["last_count"] is None for v in info.values()):
         st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
-    st.caption("Use follows the production habit of the last 30 days from 🏭 Log production, weekday by weekday "
-               "(Sundays, buns made only on some days); days left and runs out go day by day with it.")
+    st.caption("Use follows the production habit from 🏭 Log production, weekday by weekday (Sundays, buns made only "
+               "on some days); days left and runs out go day by day with it. ✏️ = your own use / week.")
+    with st.expander("✏️ Adjust paper use (flexible)" + (f" · {len(own_week)} set by you" if own_week else "")):
+        fn_ = st.session_state.get("paper_fn", 0)
+        f1, f2 = st.columns([1, 2])
+        hd_new = f1.selectbox("🗓️ Habit from the last", [7, 14, 30, 60, 90], index=[7, 14, 30, 60, 90].index(hd)
+                              if hd in (7, 14, 30, 60, 90) else 2, key=f"paper_hd_{fn_}",
+                              format_func=lambda x: f"{x} days", disabled=not can_edit)
+        f2.caption("Short (7–14 days) follows a new habit fast; long (60–90 days) is steadier. Type ✏️ your use / week "
+                   "for a paper when you know production will change (more N22, a new customer…); empty = the app's "
+                   "habit. Your number keeps the weekday shape.")
+        odf = pd.DataFrame([{"Paper": nm, "App / week": int(info[nm]["app_week"]),
+                             "✏️ Your use / week": int(own_week[nm]) if nm in own_week else None} for nm in info])
+        oed = st.data_editor(odf, hide_index=True, width="stretch", key=f"paper_own_{fn_}",
+                             disabled=["Paper", "App / week"] if can_edit else True, column_config={
+                                 "App / week": st.column_config.NumberColumn("App / week", format="%d"),
+                                 "✏️ Your use / week": st.column_config.NumberColumn(
+                                     "✏️ Your use / week", min_value=0, step=500, format="%d",
+                                     help="empty = the app's habit")})
+        if can_edit:
+            g1, g2 = st.columns(2)
+            if g1.button("💾 Save", key=f"paper_own_save_{fn_}", type="primary"):
+                ow = {r["Paper"]: int(_num(r["✏️ Your use / week"])) for r in oed.to_dict("records")
+                      if _num(r["✏️ Your use / week"]) > 0}
+                try:
+                    def _chp(c):
+                        c.setdefault("paper", {})
+                        c["paper"] = {**paper_cfg(c), "own_week": ow, "habit_days": int(hd_new)}
+                    update_settings(_chp)
+                    audit("paper use adjusted", f"habit {hd_new} days · " + ", ".join(f"{k} {v:,}/week" for k, v in ow.items()))
+                    st.session_state["paper_fn"] = fn_ + 1
+                    st.session_state["paper_flash"] = "✅ Saved — the paper forecast uses it now."
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
+            if g2.button("↺ Use the app's habit for all", key=f"paper_own_clear_{fn_}", disabled=not own_week):
+                try:
+                    update_settings(lambda c: c.__setitem__("paper", {**paper_cfg(c), "own_week": {}}))
+                    st.session_state["paper_fn"] = fn_ + 1
+                except Exception as e:
+                    st.error(f"⚠️ Not saved: {e}")
+                    st.stop()
+                _rerun_here()
     for name in tab["Paper"]:
         v = info[name]
         stt, per_cday = v["stt"], v["per_cday"]
@@ -2866,7 +2935,8 @@ def page_paper(cfg, can_edit, me):
             if stt["last_count"] is None:
                 st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
             elif v["per_cday"] <= 0:
-                st.info("No production logged in the last 30 days, so the app cannot tell how fast the paper goes.")
+                st.info("No production logged in this time, so the app cannot tell how fast the paper goes — type "
+                        "✏️ your use / week in ✏️ Adjust paper use.")
             else:
                 arrive = t + timedelta(days=lead)
                 hb = v["habit"]
@@ -2883,10 +2953,11 @@ def page_paper(cfg, can_edit, me):
                                f"(when stock + on order drops under {int(v['order_point']):,} sheets = {lead} days delivery "
                                f"+ {keep} days kept).")
                 W_ = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-                st.caption("🗓️ Habit (last 30 days): " + " · ".join(f"{W_[i]} {int(v['habit'][i]):,}" for i in range(7)))
+                st.caption(f"🗓️ Habit · {hd} days" + (" · ✏️ your use / week" if v["own"] else "") + ": "
+                           + " · ".join(f"{W_[i]} {int(v['habit'][i]):,}" for i in range(7)))
                 st.caption(f"Keep at least {int(v['need_keep']):,} sheets ({keep} days). Order point {int(v['order_point']):,}. "
                            f"After an order: {int(v['target']):,} ({lead + keep + cover} days). "
-                           f"From {v['ndays']} production day(s) in the last 30 days"
+                           f"From {v['ndays']} production day(s) in the last {hd} days"
                            + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
                               f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
             if len(stt["open_orders"]):
@@ -3090,7 +3161,7 @@ def page_paper(cfg, can_edit, me):
                           "per_pack": int(_num(r["Sheets per pack"]) or 1000)}
                          for r in ed.to_dict("records") if str(r.get("Paper") or "").strip()]
                 try:
-                    update_settings(lambda c: c.__setitem__("paper", {"types": types, "lead_days": int(ld),
+                    update_settings(lambda c: c.__setitem__("paper", {**paper_cfg(c), "types": types, "lead_days": int(ld),
                                                                       "keep_days": int(kd), "order_days": int(od),
                                                                       "basis": bs, "check_every": ce}))
                     audit("paper settings saved", f"{len(types)} paper(s), delivery {ld} d, keep {kd} d")
