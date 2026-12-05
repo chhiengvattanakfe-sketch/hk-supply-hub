@@ -1010,6 +1010,14 @@ KM = {
     "Nothing changed.": "គ្មានអ្វីផ្លាស់ប្តូរ។",
     "line(s) changed,": "ជួរបានកែ,",
     "deleted.": "បានលុប។",
+    "Use / week": "ប្រើ / សប្តាហ៍",
+    "Use / 30 days": "ប្រើ / ៣០ ថ្ងៃ",
+    "🏭 Used / week": "🏭 ប្រើ / សប្តាហ៍",
+    "in 30 days": "ក្នុង ៣០ ថ្ងៃ",
+    "🗓️ Habit (last 30 days):": "🗓️ ទម្លាប់ផលិត (៣០ ថ្ងៃចុងក្រោយ):",
+    "Use follows the production habit of the last 30 days from 🏭 Log production, weekday by weekday (Sundays, buns made only on some days); days left and runs out go day by day with it.":
+        "ការប្រើតាមទម្លាប់ផលិត ៣០ ថ្ងៃចុងក្រោយពី 🏭 កត់ការផលិត តាមថ្ងៃនីមួយៗក្នុងសប្តាហ៍ (ថ្ងៃអាទិត្យ នំដែលផលិតតែខ្លះថ្ងៃ); ថ្ងៃនៅសល់ និងថ្ងៃអស់ គិតមួយថ្ងៃម្តងតាមវា។",
+    "Mon": "ចន្ទ", "Tue": "អង្គារ", "Wed": "ពុធ", "Thu": "ព្រហ", "Fri": "សុក្រ", "Sat": "សៅរ៍", "Sun": "អាទិត្យ",
     "✏️ Adjust sales / day and target days": "✏️ កែការលក់ / ថ្ងៃ និងថ្ងៃគោលដៅ",
     "✏️ Adjust the plan — max production per day, sales / day, target days": "✏️ កែផែនការ — ការផលិតអតិបរមាក្នុងមួយថ្ងៃ, ការលក់ / ថ្ងៃ, ថ្ងៃគោលដៅ",
     "🎯 Target days": "🎯 ថ្ងៃគោលដៅ",
@@ -2616,7 +2624,10 @@ def _paper_buns(t, buns):
 
 
 def paper_use(cfg, prod, buns, t, days=30):
-    """Sheets used per production day (average of the last `days` days that have production logged)."""
+    """The production habit of the last month, per paper and weekday: {paper: ({0..6: sheets}, n_days)}.
+    Each weekday = average of the days with production logged on that weekday (a bun not made that day counts 0),
+    so N22 made Tue/Fri only, smaller Sundays etc. are followed as they really are. Days with nothing logged
+    (closed, or not logged) are left out."""
     pc = paper_cfg(cfg)
     if prod.empty:
         return {}
@@ -2624,13 +2635,33 @@ def paper_use(cfg, prod, buns, t, days=30):
     p["_d"] = p["Prod_Date"].map(_day)
     p["_n"] = p["Pcs"].map(_num).astype(float)
     p = p[p["_d"].notna() & (p["_d"] <= t) & (p["_d"] > t - timedelta(days=days))]
+    days_ = sorted(p.loc[p["_n"] > 0, "_d"].unique())
     out = {}
     for ty in pc["types"]:
-        use = p[p["Bun"].isin(_paper_buns(ty, buns))]
-        per_day = use.groupby("_d")["_n"].sum() * float(_num(ty.get("per_bun", 1)) or 1)
-        out[ty["name"]] = (float(per_day.mean()) if len(per_day) else 0.0, int(len(per_day)))
+        per = float(_num(ty.get("per_bun", 1)) or 1)
+        g = p[p["Bun"].isin(_paper_buns(ty, buns))].groupby("_d")["_n"].sum().reindex(days_).fillna(0) * per
+        wk = {}
+        for wd in range(7):
+            v = [g[d] for d in days_ if d.weekday() == wd]
+            wk[wd] = float(sum(v) / len(v)) if v else 0.0
+        out[ty["name"]] = (wk, len(days_))
     return out
 
+
+def _need(habit, start, ndays):
+    """sheets used from `start` for `ndays` calendar days, by the weekday habit"""
+    return sum(habit[(start + timedelta(days=i)).weekday()] for i in range(int(ndays)))
+
+
+def _run_out(habit, start, stock, limit=1000):
+    """(days the stock lasts, run-out date) going day by day with the weekday habit"""
+    left = stock
+    for i in range(limit):
+        d = start + timedelta(days=i)
+        left -= habit[d.weekday()]
+        if left < 0:
+            return i, d
+    return limit, start + timedelta(days=limit)
 
 def paper_state(cfg, prod, buns, moves, t):
     """{paper: dict(stock, last_count, on_order, open_orders, used_since, ...)}"""
@@ -2742,14 +2773,27 @@ def page_paper(cfg, can_edit, me):
     for name, stt in state.items():
         ty = stt["type"]
         per_pack = max(float(_num(ty.get("per_pack", 1000))), 1.0)
-        avg, ndays = use.get(name, (0.0, 0))
-        per_pday = (cap * float(_num(ty.get("per_bun", 1)) or 1) * _cap_share(cfg, prod, buns, ty, t)
-                    if pc.get("basis") == "capacity" and cap else avg)
-        per_cday = per_pday * pdays_week / 7                       # per calendar day
+        habit, ndays = use.get(name, ({i: 0.0 for i in range(7)}, 0))
+        if pc.get("basis") == "capacity" and cap and sum(habit.values()) > 0:     # same habit, full production
+            prod_days_ = max(sum(1 for v in habit.values() if v > 0), 1)
+            f = cap * float(_num(ty.get("per_bun", 1)) or 1) * _cap_share(cfg, prod, buns, ty, t) * prod_days_ \
+                / sum(habit.values())
+            habit = {k: v * f for k, v in habit.items()}
+        week = sum(habit.values())
+        per_cday = week / 7                                        # per calendar day, Sundays and all
+        per_pday = week / max(sum(1 for v in habit.values() if v > 0), 1)
+        today_done = (not prod.empty) and (prod["Prod_Date"].map(_day) == t).any()
+        start = t + timedelta(days=1) if today_done else t        # today's production already taken off?
         stock, onord = max(stt["stock"], 0.0), stt["on_order"]
-        days_left = stock / per_cday if per_cday else None
-        need_keep, order_point = per_cday * keep, per_cday * (lead + keep)
-        target = per_cday * (lead + keep + cover)
+        if per_cday > 0:
+            days_left, run_out = _run_out(habit, start, stock)
+            days_left += (start - t).days
+        else:
+            days_left, run_out = None, None
+        need_keep = _need(habit, start, keep)
+        order_point = _need(habit, start, lead + keep)
+        target = _need(habit, start, lead + keep + cover)
+        week_more = _need(habit, start + timedelta(days=lead + keep), 7)
         packs = int(math.ceil(max(target - stock - onord, 0) / per_pack))
         if stt["last_count"] is None:
             status = "⚪ No count yet"
@@ -2761,14 +2805,19 @@ def page_paper(cfg, can_edit, me):
             status = "🟡 Less than 1 month until the order arrives"
         elif stock + onord < order_point:
             status = "🟠 Order now from Vietnam"
-        elif stock + onord < order_point + per_cday * 7:
+        elif stock + onord < order_point + week_more:
             status = "🟡 Order soon (within a week)"
         else:
             status = "🟢 OK"
-        run_out = (t + timedelta(days=int(days_left))) if days_left is not None else None
-        order_by = (t + timedelta(days=max(int((stock + onord - order_point) / per_cday), 0))) if per_cday else None
-        need_order = stt["last_count"] is not None and per_cday > 0 and packs > 0 and stock + onord < order_point + per_cday * 7
+        order_by = None
+        if per_cday > 0:                                           # last day stock + on order still covers delivery + keep
+            for i in range(400):
+                if stock + onord - _need(habit, start, i) < _need(habit, start + timedelta(days=i), lead + keep):
+                    order_by = start + timedelta(days=max(i - 1, 0))
+                    break
+        need_order = stt["last_count"] is not None and per_cday > 0 and packs > 0 and stock + onord < order_point + week_more
         info[name] = dict(stt=stt, ty=ty, per_pack=per_pack, per_pday=per_pday, per_cday=per_cday, stock=stock,
+                          habit=habit, week=week, start=start,
                           onord=onord, days_left=days_left, need_keep=need_keep, order_point=order_point,
                           target=target, packs=packs, status=status, run_out=run_out, order_by=order_by,
                           need_order=need_order, ndays=ndays)
@@ -2776,7 +2825,7 @@ def page_paper(cfg, can_edit, me):
                      else "all", "Status": status, "In stock (sheets)": int(stock),
                      "Days left": round(days_left) if days_left is not None and stt["last_count"] is not None else None,
                      "Runs out": f"{run_out:%d %b}" if run_out and stt["last_count"] is not None else "-",
-                     "On order": int(onord), "Use / prod. day": int(per_pday),
+                     "On order": int(onord), "Use / week": int(week), "Use / 30 days": int(per_cday * 30),
                      "Order now (packs)": packs if need_order else 0,
                      "Order by": f"{order_by:%d %b}" if order_by and stt["last_count"] is not None else "-"})
     tab = pd.DataFrame(rows)
@@ -2794,13 +2843,15 @@ def page_paper(cfg, can_edit, me):
         "Days left": st.column_config.NumberColumn("Days left", format="%d"),
         "Runs out": st.column_config.TextColumn("Runs out"),
         "On order": st.column_config.NumberColumn("On order", format="%d"),
-        "Use / prod. day": st.column_config.NumberColumn("Use / prod. day", format="%d"),
+        "Use / week": st.column_config.NumberColumn("Use / week", format="%d"),
+        "Use / 30 days": st.column_config.NumberColumn("Use / 30 days", format="%d"),
         "Order now (packs)": st.column_config.NumberColumn("Order now (packs)", format="%d"),
         "Order by": st.column_config.TextColumn("Order by"),
         "Status": st.column_config.TextColumn("Status", width="medium")})
     if any(v["stt"]["last_count"] is None for v in info.values()):
         st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
-    st.caption("Days left / runs out count all days; use per production day comes from 🏭 Log production.")
+    st.caption("Use follows the production habit of the last 30 days from 🏭 Log production, weekday by weekday "
+               "(Sundays, buns made only on some days); days left and runs out go day by day with it.")
     for name in tab["Paper"]:
         v = info[name]
         stt, per_cday = v["stt"], v["per_cday"]
@@ -2810,27 +2861,32 @@ def page_paper(cfg, can_edit, me):
             c1.metric("📦 In stock now", f"{int(v['stock']):,}", f"{v['stock'] / v['per_pack']:,.1f} packs", delta_color="off")
             c2.metric("📆 Lasts", f"{v['days_left']:,.0f} days" if v["days_left"] is not None else "-",
                       f"until {v['run_out']:%d %b %Y}" if v["run_out"] else "", delta_color="off")
-            c3.metric("🏭 Used / production day", f"{int(v['per_pday']):,}", f"{int(per_cday * 30):,} a month", delta_color="off")
+            c3.metric("🏭 Used / week", f"{int(v['week']):,}", f"{int(per_cday * 30):,} in 30 days", delta_color="off")
             c4.metric("🚚 On order", f"{int(v['onord']):,}", f"{len(stt['open_orders'])} order(s)", delta_color="off")
             if stt["last_count"] is None:
                 st.info("Count the paper once (✏️ Stock in / available now, below) — from then on the app takes off what production uses.")
-            elif v["per_pday"] <= 0:
+            elif v["per_cday"] <= 0:
                 st.info("No production logged in the last 30 days, so the app cannot tell how fast the paper goes.")
             else:
                 arrive = t + timedelta(days=lead)
-                at_arrival = v["stock"] - per_cday * lead + v["onord"]
+                hb = v["habit"]
+                at_arrival = max(v["stock"] - _need(hb, v["start"], lead) + v["onord"], 0)
+                d_then = _run_out(hb, arrive, at_arrival)[0]
+                d_after = _run_out(hb, arrive, at_arrival + v["packs"] * v["per_pack"])[0]
                 if v["need_order"]:
                     st.warning(f"🛒 **Order {v['packs']:,} packs ({v['packs'] * v['per_pack']:,.0f} sheets) from Vietnam now.** "
                                f"It arrives about **{arrive:%d %b}**; you will have about "
-                               f"**{max(at_arrival, 0) / per_cday:,.0f} days** left then, and "
-                               f"**{(max(at_arrival, 0) + v['packs'] * v['per_pack']) / per_cday:,.0f} days** after it arrives.")
+                               f"**{d_then:,} days** left then, and "
+                               f"**{d_after:,} days** after it arrives.")
                 else:
                     st.success(f"✅ Enough for now. Order by about **{v['order_by']:%d %b %Y}** "
                                f"(when stock + on order drops under {int(v['order_point']):,} sheets = {lead} days delivery "
                                f"+ {keep} days kept).")
+                W_ = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+                st.caption("🗓️ Habit (last 30 days): " + " · ".join(f"{W_[i]} {int(v['habit'][i]):,}" for i in range(7)))
                 st.caption(f"Keep at least {int(v['need_keep']):,} sheets ({keep} days). Order point {int(v['order_point']):,}. "
                            f"After an order: {int(v['target']):,} ({lead + keep + cover} days). "
-                           f"Average of {v['ndays']} production day(s) in the last 30 days"
+                           f"From {v['ndays']} production day(s) in the last 30 days"
                            + (f" · counted {stt['count_date']:%d %b}: {float(stt['last_count']['_s']):,.0f}, "
                               f"used since {int(stt['used']):,}, received {int(stt['received']):,}" if stt["count_date"] else ""))
             if len(stt["open_orders"]):
